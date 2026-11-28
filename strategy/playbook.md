@@ -12335,3 +12335,13 @@ had no tradeable edge.
   .14; it settled No (WSV CF -5). Do not cite a normal-tail excess over a <.03 ask on a bucket
   >1.5 sd from centre as edge; record it market-agrees unless a fresh print moves the centre.
   n=1, no gate change. Taiwan locals family closed: 5 rows net -.027 vs mid, no edge.
+
+## 2026-11-28 20:10Z: Taiwan mayors x3 + Musk Nov26-28 65-89 x2 settled (LIGHT, cloud, RETRO-20261128-2010)
+
+- Net dBrier +.084. Taiwan: Hsinchu Co (.42 vs .345, KMT won) is a second case of KMT beating
+  autumn polls that favoured the green/independent candidate (New Taipei was the first). For
+  Taiwan locals, a single favourable poll does not justify sitting above the book against the
+  KMT's structural lean. Family closed at 8 rows, net about -.019; no gate change.
+- Musk final-12h full-set reads: Nov26-28 06Z n=27 read (.56 vs .635 on 65-89) lost +.060.
+  Full-set tally is now 2 for, 2 against (Oct22-24, Oct29-31 / Oct31-Nov2, Nov26-28). No edge
+  shown; postcount stays category-barred, forecast-only.
