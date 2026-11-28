@@ -12329,3 +12329,9 @@ had no tradeable edge.
   Tainan (.94 vs .9465) both resolved Yes; I shaded both long-held DPP strongholds below the
   book on mixed/thin polls and lost ~.010 Brier to the mid. In safe-seat incumbent-party
   markets, a single narrow poll is not grounds to sit below the book; n=2, no gate change.
+
+- **AAA daily-bucket far tails (RETRO-20261128-1815):** Nov28 centre 3.5316 vs actual 3.5305
+  (trailing-5 drift rule held). The 3.54-3.5499 bucket quoted .002/.03 while my N(sd .94c) gave
+  .14; it settled No (WSV CF -5). Do not cite a normal-tail excess over a <.03 ask on a bucket
+  >1.5 sd from centre as edge; record it market-agrees unless a fresh print moves the centre.
+  n=1, no gate change. Taiwan locals family closed: 5 rows net -.027 vs mid, no edge.
