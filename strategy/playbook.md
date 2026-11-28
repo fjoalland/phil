@@ -12324,3 +12324,8 @@ had no tradeable edge.
   change (n=1). Grade the open Vic seat-composition rows (Labor 2nd 4a543d4c766d .80 vs
   .86, Greens 3rd ad7e54c1b73d .27 vs .36) together at settlement (end Nov29 04:59Z); both
   shade below the book, so they are a 2-row test of the Vic seat-split reads.
+
+- **Taiwan 2026 locals, calibration note (RETRO-20261128-1610):** Kaohsiung (.80 vs .825) and
+  Tainan (.94 vs .9465) both resolved Yes; I shaded both long-held DPP strongholds below the
+  book on mixed/thin polls and lost ~.010 Brier to the mid. In safe-seat incumbent-party
+  markets, a single narrow poll is not grounds to sit below the book; n=2, no gate change.
