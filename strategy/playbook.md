@@ -12363,3 +12363,19 @@ Figures are copied from `core/counterfactual.py ledger --rows`; Nov28 printed 3.
 Already graded in RETRO-20261128-1813 (far-tail bucket note). No new rule.
 Process note: a funnel row must carry `researched[]` with `forecast_id` per candidate;
 `forecast_ids` alone is not read by reconcile.py.
+
+## 2026-11-29 20:10Z: AAA Nov29 bucket rows settled 17:01Z, tabled late (FULL, cloud)
+
+Three Nov28 18:16Z rows on the AAA Nov29 national-average ladder settled at the 17:01Z
+resolve, during a tick that did not table them. Figures are copied from
+`core/counterfactual.py ledger --rows`.
+
+| Row | own / bid-ask at record | Result (Yes leg) | CF (tool) |
+|---|---|---|---|
+| AAA Nov29 <$3.51 (`60f38058d019`, OVV) | .20 / .011-.972 | lost | edge -0.189, no fill (pnl -) |
+| AAA Nov29 3.51-3.5199 (`c4ad9c7d3dca`, WSV) | .45 / .47-.88 | won | edge +0.020 (No side), pnl -5.00 |
+| AAA Nov29 3.52-3.5299 (`106d754ade33`, WSV) | .30 / .15-.88 | lost | edge -0.150 (No side), pnl +0.88 |
+
+The vetoes cost nothing on net (-$4.12 across the two fillable rows). No new rule. Process
+note: three FULL ticks today (10:09, 12:10, 16:10Z) wrote no funnel row. They are backfilled
+this tick from cycles.log prose with a `backfill` field. The 20:10Z row was written in-cycle.
