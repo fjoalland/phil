@@ -12345,3 +12345,21 @@ had no tradeable edge.
 - Musk final-12h full-set reads: Nov26-28 06Z n=27 read (.56 vs .635 on 65-89) lost +.060.
   Full-set tally is now 2 for, 2 against (Oct22-24, Oct29-31 / Oct31-Nov2, Nov26-28). No edge
   shown; postcount stays category-barred, forecast-only.
+
+## 2026-11-29 00:09Z: four AAA WSV rows settled Nov28 17:0xZ, tabled late (FULL, cloud)
+
+The 18:11Z Nov28 FULL settled these but did not table them, and its funnel row carried
+`forecast_ids` without a `researched` list, so `reconcile.py` could not see three
+forecasts. Both repaired this tick (funnel row backfilled with `researched_backfill`).
+Figures are copied from `core/counterfactual.py ledger --rows`; Nov28 printed 3.5305.
+
+| Row | own / bid-ask at record | Result (Yes leg) | CF (tool) |
+|---|---|---|---|
+| Gas $3.54 Low wk-Nov23 (`9931d3ba67d1`, WSV) | .33 / .02-.98 | won | refused, entry .98 outside band |
+| AAA Nov28 3.53-3.5399 (`5d0b1fc25535`, WSV) | .37 / .135-.593 | won | edge -0.223, pnl +3.43 |
+| AAA Nov28 <3.53 (`958d9c57f011`, WSV) | .46 / .48-.856 | lost | edge +0.020, pnl +4.62 |
+| AAA Nov28 3.54-3.5499 (`8acb82f4b384`, WSV) | .14 / .002-.03 | lost | edge +0.110, pnl -5.00 |
+
+Already graded in RETRO-20261128-1813 (far-tail bucket note). No new rule.
+Process note: a funnel row must carry `researched[]` with `forecast_id` per candidate;
+`forecast_ids` alone is not read by reconcile.py.
