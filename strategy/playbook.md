@@ -12394,3 +12394,20 @@ this tick from cycles.log prose with a `backfill` field. The 20:10Z row was writ
   plus a `--note "shadow-tilt .10: p=<x>"` value on the same row. Grade capped vs shadow
   against the mid at each release. Lift the bet-side cap only after the shadow beats the
   capped estimate on 3 graded releases.
+
+## 2026-11-30 18:10Z: Sweden PM bet won, AAA Nov high/low ladder settled (FULL, cloud, RETRO-20261130-1810)
+
+| Row | own / mid | Result (Yes leg) | CF (tool) |
+|---|---|---|---|
+| Sweden Andersson PM (`650a1bcef8e7`, OVV) | .805 / .865 | lost | No edge +.055, pnl +30.71 |
+| Gas $4.20 High (`d7cc151ba0e1`, WSV) | .01 / .38 | lost | No edge +.090, pnl +0.56 |
+| Gas $3.95 High (`6414c35085a8`, WSV) | .02 / .55 | lost | No edge +.170, pnl +1.17 |
+| Gas $3.85 High (`8bdab895b27e`, WSV) | .08 / .53 | lost | No edge +.070, pnl +0.88 |
+| Gas $4.10 High (`02f3644a5448`, WSV) | .01 / .44 | lost | refused, entry .99 |
+| Gas $3.80 High (`110c900be5c2`, WSV) | .04 / .235 | lost | No edge +.140, pnl +1.10 |
+| Gas $3.90 High (`9830e38a5f75`, WSV) | .015 / .485 | lost | No edge +.045, pnl +0.32 |
+
+Mechanical totals: OVV 323 rows, 237 trd, 129W/184L, +$192.75; WSV 233 rows, 214 trd,
+89W/89L, -$188.84. Bet e746d7e1ba99 (Sweden No .21, own .27) won +$18.81. The OVV row
+cost +$30.71 of CF but the same side was bet a week later. No rule change (n=1 politics;
+WSV gas upside capped by .9+ No asks).
