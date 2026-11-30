@@ -12379,3 +12379,18 @@ resolve, during a tick that did not table them. Figures are copied from
 The vetoes cost nothing on net (-$4.12 across the two fillable rows). No new rule. Process
 note: three FULL ticks today (10:09, 12:10, 16:10Z) wrote no funnel row. They are backfilled
 this tick from cycles.log prose with a `backfill` field. The 20:10Z row was written in-cycle.
+
+## 2026-11-30 16:1xZ: Canada Sep GDP flash -0.1 -> print -0.3 (FULL, cloud, RETRO-20261130-1610)
+
+- `d7af9c4caf5e` (-0.2..-0.1 Yes, own .43, mid .51, forecast-only under the 10-30 guard)
+  settled No. Own Brier .185 vs mid .260. The flash->first-print table is now n=17: add
+  -0.1 -> -0.3, error -0.2.
+- Two releases running (Aug, Sep), post-flash hard data pointed down and the print came in
+  0.2 below the flash, beyond the 0.05 tilt cap both times. n=2, so the bet-side cap is
+  UNCHANGED.
+- **Pre-registered shadow test (from the Oct 2026 release, StatCan Dec 23):** when the
+  reference month's post-flash mfg volume and wholesale volume both move the same way
+  (mfg ≥1%, wholesale or wholesale ex-petro ≥0.5%), record the normal 0.05-capped forecast
+  plus a `--note "shadow-tilt .10: p=<x>"` value on the same row. Grade capped vs shadow
+  against the mid at each release. Lift the bet-side cap only after the shadow beats the
+  capped estimate on 3 graded releases.
