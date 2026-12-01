@@ -12465,3 +12465,10 @@ WSV net +$6.77, OVV +$49.35. The OVV row is the 37%-count Vic read (RETRO-202612
 the veto blocked the best counterfactual of the week. OVV stays positive lifetime
 (+$242.10, 324 rows). n=1 on count-night reads, so no gate change; it is the second
 politics OVV row in a week that would have paid (Sweden 650a1bcef8e7 +$30.71).
+
+## 2026-12-01 12:10Z: Vic Greens-3rd rows settled No (FULL, cloud, RETRO-20261201-1210)
+
+- 4 Greens-3rd forecasts, net -.437 dBrier; mirror of the Labor-2nd rows (one event).
+  OVV row `1f8bbf42c854` CF +$17.94. **Sibling-market grading rule:** when complementary
+  seat-split markets resolve on one count, tally them as one observation in any
+  count-night edge claim (n counts elections, not rows). No gate change.
