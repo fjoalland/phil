@@ -12411,3 +12411,14 @@ Mechanical totals: OVV 323 rows, 237 trd, 129W/184L, +$192.75; WSV 233 rows, 214
 89W/89L, -$188.84. Bet e746d7e1ba99 (Sweden No .21, own .27) won +$18.81. The OVV row
 cost +$30.71 of CF but the same side was bet a week later. No rule change (n=1 politics;
 WSV gas upside capped by .9+ No asks).
+
+## 2026-12-01 00:10Z: MSFT #2 Nov30 bet lost after NVDA post-crash rebound (FULL, cloud, RETRO-20261201-0010)
+
+- **Post-shock mcap-rank cap.** In the 5 sessions after any top-3 contender moves
+  >=10% in one day, cap any `equities-mcap` rank estimate to [.10, .88], and
+  measure bet edge against the capped number. A Gaussian sd over a window that
+  holds the crash day misses rebound and overreaction tails. Evidence:
+  1f698aa2cec5 MSFT #2 at .92 vs ask .83 lost -$5. NVDA gained ~21% relative in
+  6 sessions after its -14% day. The 2026-10-31 note had the opposite sign but
+  cost far less (.011 vs .20 Brier). Review when n>=5 post-shock rows have settled.
+- WSV CF +5 rows, +$6.78 (238 rows, 92W/91L, -$182.06). No gate change.
