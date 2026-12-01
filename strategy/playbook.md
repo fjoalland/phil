@@ -12433,3 +12433,17 @@ WSV gas upside capped by .9+ No asks).
 - Record an `equities-mcap` rank forecast only after the share-class / CMC convention is
   worked for that tick. A row superseded in the same tick is still scored: `43d9b13d46a9`
   (.60, superseded 12s later by .68 `ee0fc7f3cb09`) cost +.058 for nothing.
+
+## 2026-12-01 08:10Z: Nov crypto-touch + Vic seat-split rows settled (FULL, cloud, RETRO-20261201-0810)
+
+- **Touch tally update:** ETH dip $1,500 Nov `18bf6e55ae05` above-mid (.58 vs .482) no
+  touch, +.104; BTC reach $65k Nov `b88a161809fd` within .05 (.42 vs .375) no touch, +.036.
+  Now above n=21, within n=44. **Crash-week vol rule:** when the touch.py vol input window
+  (e.g. 168h 1h realized) contains a >=8% daily move, est_prob uses the blend of that vol
+  and the 720h vol, with the raw single-window value in the note as "raw: X". Both rows
+  above used crash-week 1h vol (.93 for ETH) and both overstated. Recording rule only;
+  touch stays forecast-only. Grade raw vs blend at the next 3 settled touch rows.
+- **Vic 2026 count-night (politics-general):** 4 Labor-2nd rows + Greens-2nd, net -.441.
+  Most from one read at 37% counted (.70 vs .928, -.371). One election, correlated rows:
+  no edge claim, no gate change. Live-count seat tallies are worth a forecast row when the
+  book sits >.90 on a seat split that the ABC count shows within 2 seats.
