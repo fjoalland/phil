@@ -12519,3 +12519,22 @@ Mandeb any-day max rows lost above the mid (+.436). Figures from `core/counterfa
 - **Shipping weekly ladders wk Nov 23:** Hormuz 6 rows -.569, Suez 7 rows
   -.823, all below-mid reads won. No change; the any-day max rule from
   16:10Z still applies.
+
+## 2026-12-01 20:10Z: reconcile backfill, 6 settled WSV rows (FULL, cloud, RETRO-20261201-2010)
+
+reconcile.py flagged 6 wide-spread-veto rows settled 16:29-17:02Z Dec 1 with no CF entry.
+Figures from `core/counterfactual.py ledger --rows`.
+
+| Row | Veto | Result (CF side) | CF (tool) |
+|---|---|---|---|
+| Suez 320+ wk Nov23 (`00d9b69849be`, WSV) | wide-spread-veto | no side won | edge +0.050, pnl +1.67 |
+| Suez 300+ wk Nov23 (`11cc3f7e10ed`, WSV) | wide-spread-veto | no side won | edge +0.040, pnl +15.83 |
+| AAA Dec1 <3.49 (`3e86d2daf2bf`, WSV) | wide-spread-veto | no side lost | edge -0.373, pnl -5.00 |
+| AAA Dec1 3.49-3.4999 (`a37170d0403c`, WSV) | wide-spread-veto | no side won | edge -0.260, pnl +0.56 |
+| AAA Dec1 3.50-3.5099 (`ee9e4aa310b8`, WSV) | wide-spread-veto | entry .962 outside [.02,.95], no CF fill | edge -0.102 |
+| AAA Dec1 3.51-3.5199 (`b3c1ae576637`, WSV) | wide-spread-veto | entry .994 outside [.02,.95], no CF fill | edge -0.014 |
+
+- Suez wk Nov 23 landed below 300 against a 6/8 recent-weeks base rate: both rows were
+  below the junk-wide mid and the veto cost +$17.50 CF. One family-week; no gate change.
+- AAA Dec 1 printed below 3.49 (own .48, mid .49): the sd model's centre held, the WSV
+  veto saved -$5 net on the ladder. No gate change.
