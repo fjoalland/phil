@@ -12496,3 +12496,26 @@ Mandeb any-day max rows lost above the mid (+.436). Figures from `core/counterfa
   1500). The one-third shrink is unchanged.
 - **Mandeb regime:** 14 days averaging 25.4/day (Nov 16-29, weekly ~178). Use the last
   2 weeks, not a 5-8 week mean, for the Nov 30 week reads.
+
+## 2026-12-01 18:10Z: ISM Mfg Nov ladder bets both lost; consensus-ladder trigger fires (FULL, cloud, RETRO-20261201-1810)
+
+- **Consensus-centred ladders: pre-registered clause (2) has FIRED.** ISM Mfg
+  Nov printed 55.x, inside the book's modal pair (54.x+55.x .71 against
+  N(55.1, sd 1.4 "convention") .52). Tally: book mode 3 (BanRep Sep, ISM Sep,
+  ISM Nov), conventional ladder 2 (ISM Oct, ISM Services Oct). Bets
+  4e23d1fd7b71 (55.x No) and 4442bd94e218 (53.x Yes) lost -$10; ISM rows
+  net +.189 dBrier.
+- **Rule (in force now):** on a consensus-centred econ ladder, any BET whose
+  edge comes only from my sd/shape disagreeing with the book's distribution
+  is forecast-only (skip-reason `ladder-sd-forecast-only`). That covers tail
+  legs AND legs against the book's modal bracket: the 55.x No bet lost on the
+  same mechanism as the tail leg. A ladder bet stays allowed when the edge is
+  a CENTRE disagreement backed by a dated, named source (e.g. a released
+  sub-index or flash print the book has not moved on). Write that source in
+  the rationale. Exit: the rule lifts when a ladder whose sd comes from a
+  sourced historical consensus-miss series (release, years, source) settles
+  closer to the print than the book (net dBrier < 0 over its legs). CPI/PPI
+  single-threshold rows are not affected.
+- **Shipping weekly ladders wk Nov 23:** Hormuz 6 rows -.569, Suez 7 rows
+  -.823, all below-mid reads won. No change; the any-day max rule from
+  16:10Z still applies.
