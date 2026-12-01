@@ -12447,3 +12447,21 @@ WSV gas upside capped by .9+ No asks).
   Most from one read at 37% counted (.70 vs .928, -.371). One election, correlated rows:
   no edge claim, no gate change. Live-count seat tallies are worth a forecast row when the
   book sits >.90 on a seat split that the ABC count shows within 2 seats.
+
+## 2026-12-01 08:1xZ: veto rows settled Nov30-Dec1, tabled late (FULL, cloud)
+
+Figures copied from `core/counterfactual.py ledger --rows`.
+
+| Row | Veto | Result (CF side) | CF (tool) |
+|---|---|---|---|
+| NVDA #3 Nov30 (`61355e9dfaaf`, WSV) | wide-spread-veto | yes side lost | edge +0.029, pnl -5.00 |
+| NVDA #3 Nov30 (`af3af892724e`, WSV) | wide-spread-veto | no side won | edge +0.063, pnl +1.60 |
+| NVDA #3 Nov30 (`95353dbb9fe0`, WSV) | wide-spread-veto | no side won | edge -0.079, pnl +5.02 |
+| Russia targets Kyiv Nov26 (`598a2a70ba0f`, WSV) | wide-spread-veto | yes side lost | edge +0.040, pnl -5.00 |
+| Hershey 5-day 6-7M (`661b2ea47b75`, WSV) | wide-spread-veto | no side won | edge +0.070, pnl +10.15 |
+| Vic Labor 2nd-most (`cad4c0e421f3`, OVV) | outside-view-veto | no side won | edge +0.208, pnl +49.35 |
+
+WSV net +$6.77, OVV +$49.35. The OVV row is the 37%-count Vic read (RETRO-20261201-0810):
+the veto blocked the best counterfactual of the week. OVV stays positive lifetime
+(+$242.10, 324 rows). n=1 on count-night reads, so no gate change; it is the second
+politics OVV row in a week that would have paid (Sweden 650a1bcef8e7 +$30.71).
