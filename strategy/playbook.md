@@ -12472,3 +12472,27 @@ politics OVV row in a week that would have paid (Sweden 650a1bcef8e7 +$30.71).
   OVV row `1f8bbf42c854` CF +$17.94. **Sibling-market grading rule:** when complementary
   seat-split markets resolve on one count, tally them as one observation in any
   count-night edge claim (n counts elections, not rows). No gate change.
+
+## 2026-12-01 16:10Z: PortWatch week Nov 23-29 settled (FULL, cloud, RETRO-20261201-1610)
+
+11 forecast rows, net dBrier +.272. Weekly sums beat the mid (9 rows, -.164); the two
+Mandeb any-day max rows lost above the mid (+.436). Figures from `core/counterfactual.py ledger --rows`.
+
+| Row | Veto | Result (CF side) | CF (tool) |
+|---|---|---|---|
+| Panama 195+ wk Nov23 (`93e1739ad54e`, WSV) | wide-spread-veto | yes side lost | edge -0.150, pnl -5.00 |
+| Malacca 1700+ wk Nov23 (`1e92ccdc70d6`, WSV) | wide-spread-veto | no side won | edge +0.070, pnl +0.68 |
+| Mandeb 32+ any day wk Nov23 (`490701e93f4b`, WSV) | wide-spread-veto | yes side lost | edge -0.130, pnl -5.00 |
+
+- **PortWatch any-day max rows (recording rule, evidence: Mandeb 32+/34+ wk Nov 23, both
+  lost at .80/.90 vs mid .54/.85; daily max 30 after a week with median 25).** When the last
+  two published weeks' daily median is below the long-run daily median, model the weekly
+  max from the last 14 published days (P(max of 7 >= k) from their empirical daily
+  frequency) and weight the 8-12 week k/n of weekly maxima at most half. Write both numbers
+  in the note. One family-week so far: if the next above-mid any-day row also loses, cap
+  any-day rows at the mid.
+- **0-published-days tally:** by family-week since the one-third rule, book 5 right /
+  2 wrong (Mandeb and Panama wk Nov 23 went against the book; Malacca landed exactly on
+  1500). The one-third shrink is unchanged.
+- **Mandeb regime:** 14 days averaging 25.4/day (Nov 16-29, weekly ~178). Use the last
+  2 weeks, not a 5-8 week mean, for the Nov 30 week reads.
