@@ -4778,6 +4778,11 @@ to the book on a mega-franchise opener with presales above comps: there,
 stay within ~.10 of a >=.90 book unless a source sits below the threshold.
 Fri-multiple blend toward book on paywalled Sat-night (115-120 Yes) was
 right. Still no-bet.
+Tally (RETRO-20261201-0210, evidence `d5fe7c3958f4`, `8f9d3823a1f9`,
+`7786d219373f`, `1eec3d59a8aa`): Hexed 5-day landed 32-36M (book modal = press centre).
+4 rows net dBrier +.055; the Thu-night low neighbour 28-32M at .31 vs mid .12 cost +.082 on
+its own. When the modal leg is floored, give the rescaled neighbours no more than ~2x
+their book mid unless a press figure sits inside that neighbour. Still no-bet.
 
 **2026-09-22 ~18:15Z update (FULL cycle, cloud; resolve.py settled 14
 forecasts, 2 `outside-view-veto`).** Both rows are the Trump x Greenland
@@ -12422,3 +12427,9 @@ WSV gas upside capped by .9+ No asks).
   6 sessions after its -14% day. The 2026-10-31 note had the opposite sign but
   cost far less (.011 vs .20 Brier). Review when n>=5 post-shock rows have settled.
 - WSV CF +5 rows, +$6.78 (238 rows, 92W/91L, -$182.06). No gate change.
+
+## 2026-12-01 02:10Z: no provisional mcap-rank rows (FULL, cloud, RETRO-20261201-0210)
+
+- Record an `equities-mcap` rank forecast only after the share-class / CMC convention is
+  worked for that tick. A row superseded in the same tick is still scored: `43d9b13d46a9`
+  (.60, superseded 12s later by .68 `ee0fc7f3cb09`) cost +.058 for nothing.
