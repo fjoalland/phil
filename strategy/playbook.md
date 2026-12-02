@@ -12573,3 +12573,15 @@ Both vetoes saved $5 each (-$10.00 CF avoided). dBrier +.745 vs mid, nearly all 
   mid, and say "coherent repricing" in the note. The gate is unchanged (never edge on this
   shape). Evidence: Dec2 book moved to 3.49 at ~00:12Z, I kept .15/.22 on "possible unseen
   info", print 3.4961. Revisit at n>=3; lift if the sd centre beats a repriced book.
+
+## 2026-12-02 22:10Z: Miami rain Dec1 OVV row settled (LIGHT, cloud, RETRO-20261202-2210)
+
+Figures from `core/counterfactual.py ledger --rows`.
+
+| Row | Veto | Result (CF side) | CF (tool) |
+|---|---|---|---|
+| Miami rain Dec1 (`add68b65e2f7`, OVV) | outside-view-veto | no side won | edge +0.160, pnl +3.93 |
+
+The veto blocked a +$3.93 winner. OVV lifetime is 329 rows, CF +$268.10. The weather slice
+is 20 rows, CF -$54.67. No gate change at n=1. NWS grid PoP <=20% with a capping AFD was the
+correct read against a .465 book.
