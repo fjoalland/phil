@@ -12553,3 +12553,23 @@ OVV net +$9.13 on one print (n=1 event under the sibling-market grading rule). N
   input for the IBGE q/q ladder. FGV Monitor do PIB is secondary. Q3 2026: IBC-Br -0.86,
   FGV -0.2, print -0.4. Write both in the note and weight IBC-Br at least 2:1. Grade it at
   the Q4 print (early Mar 2027).
+
+## 2026-12-02 20:10Z: AAA Dec2 ladder, 2 veto rows settled 17:01Z (LIGHT, cloud, RETRO-20261202-2010)
+
+Settled on the 18:10Z LIGHT tick, which logged them but wrote no retro (schedule.json rule
+breach); graded here. AAA Dec 2 printed 3.4961 (+0.72c after 7 straight declines).
+Figures from `core/counterfactual.py ledger --rows`.
+
+| Row | Veto | Result (CF side) | CF (tool) |
+|---|---|---|---|
+| AAA Dec2 3.48-3.4899 (`a7c04fc22c97`, OVV) | outside-view-veto | yes side lost | edge +0.082, pnl -5.00 |
+| AAA Dec2 3.49-3.4999 (`302e719bc36a`, WSV) | wide-spread-veto | no side lost | edge +0.679, pnl -5.00 |
+
+Both vetoes saved $5 each (-$10.00 CF avoided). dBrier +.745 vs mid, nearly all from 302e (.15 vs .859).
+- **AAA coherent-repricing rule (recording rule, n=1):** when the whole AAA daily ladder
+  reprices together (neighbouring buckets move as a block) so the modal bucket sits >= 1c
+  from my trailing-5 sd centre, the book is reading a fresher input than `aaa_log` (state
+  averages, GasBuddy). Record est_prob at least half-way from the raw sd-split toward the
+  mid, and say "coherent repricing" in the note. The gate is unchanged (never edge on this
+  shape). Evidence: Dec2 book moved to 3.49 at ~00:12Z, I kept .15/.22 on "possible unseen
+  info", print 3.4961. Revisit at n>=3; lift if the sd centre beats a repriced book.
