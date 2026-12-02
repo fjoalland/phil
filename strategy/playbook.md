@@ -12538,3 +12538,18 @@ Figures from `core/counterfactual.py ledger --rows`.
   below the junk-wide mid and the veto cost +$17.50 CF. One family-week; no gate change.
 - AAA Dec 1 printed below 3.49 (own .48, mid .49): the sd model's centre held, the WSV
   veto saved -$5 net on the ladder. No gate change.
+
+## 2026-12-02 14:10Z: Brazil Q3 GDP ladder settled (-0.4%) (FULL, cloud, RETRO-20261202-1410)
+
+5 forecast rows, net -.244 dBrier. Figures from `core/counterfactual.py ledger --rows`.
+
+| Row | Veto | Result (CF side) | CF (tool) |
+|---|---|---|---|
+| Brazil Q3 GDP -0.3..-0.1 (`1f30b5e4e41a`, OVV, superseded) | outside-view-veto | no side won | edge +0.170, pnl +3.93 |
+| Brazil Q3 GDP -0.3..-0.1 (`8e79df2c0425`, OVV) | outside-view-veto | no side won | edge +0.150, pnl +5.20 |
+
+OVV net +$9.13 on one print (n=1 event under the sibling-market grading rule). No gate change.
+- **Brazil GDP centre (recording rule):** IBC-Br quarterly q/q (sa) is the primary centre
+  input for the IBGE q/q ladder. FGV Monitor do PIB is secondary. Q3 2026: IBC-Br -0.86,
+  FGV -0.2, print -0.4. Write both in the note and weight IBC-Br at least 2:1. Grade it at
+  the Q4 print (early Mar 2027).
