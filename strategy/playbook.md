@@ -12614,3 +12614,10 @@ settled, mean dBrier +.027 vs mid.
   record est_prob at least three-quarters of the way from the raw sd-split toward the mid.
   Gate unchanged: never bet against a coherent AAA ladder from `aaa_log` alone. Revisit at
   n>=5; loosen only if the sd centre beats a coherent book once.
+
+## 2026-12-03 20:10Z: Huang "Xi" long-shot forecast settled (LIGHT, cloud, RETRO-20261203-2010)
+
+- `edb385c5feb7` own .20 vs mid .165, Yes, dBrier -.057. Dec 3 Huang hearing set: 3 settled
+  (all Yes), net dBrier about -.037. Up-shade on a topic-driven long shot was right; down-shades
+  on .90+ rows cost a little. No rule change at n=3. The deep retro should grade the whole
+  Huang set together once 'Taiwan'/'H200' settle.
