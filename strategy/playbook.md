@@ -12585,3 +12585,14 @@ Figures from `core/counterfactual.py ledger --rows`.
 The veto blocked a +$3.93 winner. OVV lifetime is 329 rows, CF +$268.10. The weather slice
 is 20 rows, CF -$54.67. No gate change at n=1. NWS grid PoP <=20% with a capping AFD was the
 correct read against a .465 book.
+
+## 2026-12-03 08:10Z: Salesforce "AI" 50+ post-event forecast settled (FULL, cloud, RETRO-20261203-0810)
+
+`850763dd6657` own .06 vs recorded mid .798, settled No, dBrier -.633. Recorded after the call
+from a full-transcript count (39 spoken standalone, 43 with compounds, both < 50).
+- **Post-event earnings-call count (recording rule, n=1):** once the call has ended and a full
+  transcript (Operator open to close) is public, count speaker text only, excluding headings and
+  speaker labels. Give both the standalone count and the count including compounds. Treat the
+  result as fact-final under the DEEP-2026-08-30 gate. If the book is one-sided (asks only on the
+  side you'd sell), record with `no-liquidity` and write "one-sided ask, not a mid" in the note.
+  Grade this shape again at n>=3 before relying on it for a bet past max_spread.
