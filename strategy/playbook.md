@@ -12605,3 +12605,12 @@ settled, mean dBrier +.027 vs mid.
   guidance figure is found, the estimate is base-rate only. Record est_prob at least half-way
   from the base rate toward the mid, and write "no consensus found" in the note. Never bet this
   shape. Revisit when the category's forecast dBrier turns negative at n>=35.
+
+## 2026-12-03 18:10Z: AAA coherent repricing n=2 (FULL, cloud, RETRO-20261203-1810)
+
+- **AAA coherent-repricing rule tightened (n=2, 2/2 book-right):** Dec2 (`302e719bc36a`,
+  .15 vs .859, Yes) and Dec3 (`227965c34f97`, .85 vs .915, Yes; print 3.502). The half-way
+  shade still cost +.015 on Dec3. When the ladder is coherent and tight (neighbour asks <= .08),
+  record est_prob at least three-quarters of the way from the raw sd-split toward the mid.
+  Gate unchanged: never bet against a coherent AAA ladder from `aaa_log` alone. Revisit at
+  n>=5; loosen only if the sd centre beats a coherent book once.
