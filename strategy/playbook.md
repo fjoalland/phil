@@ -12621,3 +12621,16 @@ settled, mean dBrier +.027 vs mid.
   (all Yes), net dBrier about -.037. Up-shade on a topic-driven long shot was right; down-shades
   on .90+ rows cost a little. No rule change at n=3. The deep retro should grade the whole
   Huang set together once 'Taiwan'/'H200' settle.
+
+## 2026-12-03 22:10Z: Huang hearing count-threshold rows settled (FULL, cloud, RETRO-20261203-2210)
+
+- **No-transcript count-threshold rule (say-the-word, recording + gate).** An "N+ times" row
+  with no per-event transcript count for this speaker in this format (first testimony, new
+  venue) records est_prob AT OR BELOW the mid. Never shade it up from interview habit. Never
+  bet this shape. Evidence: Huang "Congress" 5+ (`9eda10c15ccb` .27/.23, No) and "Trump" 5+
+  (`c5a43fb06e91` .38/.265, No), together +.094 dBrier. n=2; revisit at n>=5.
+- Post-event say-the-word rows: re-read against the CLOB book, not gamma's wide quote.
+  Secretary of Commerce .12 on gamma's .03/.549 cost .014; .05 on the CLOB's .002/.029 cost
+  .002. Taiwan .06 vs .195 (live blog had no quote) gained .034.
+- Dec 3 Huang set final for 9 of 10 rows (H200 `cfe83a97f219` still open): net dBrier about
+  +.053.
