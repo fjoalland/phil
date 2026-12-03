@@ -12596,3 +12596,12 @@ from a full-transcript count (39 spoken standalone, 43 with compounds, both < 50
   result as fact-final under the DEEP-2026-08-30 gate. If the book is one-sided (asks only on the
   side you'd sell), record with `no-liquidity` and write "one-sided ask, not a mid" in the note.
   Grade this shape again at n>=3 before relying on it for a bet past max_spread.
+
+## 2026-12-03 14:10Z: DG earnings-beat forecast settled (FULL, cloud, RETRO-20261203-1410)
+
+`1b5fe4d4eaa2` own .90 vs mid .94, settled Yes, dBrier +.0064. Earnings-beat forecasts n=25
+settled, mean dBrier +.027 vs mid.
+- **Base-rate-only earnings rows (recording rule):** when no current-quarter consensus or
+  guidance figure is found, the estimate is base-rate only. Record est_prob at least half-way
+  from the base rate toward the mid, and write "no consensus found" in the note. Never bet this
+  shape. Revisit when the category's forecast dBrier turns negative at n>=35.
