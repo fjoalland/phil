@@ -12634,3 +12634,10 @@ settled, mean dBrier +.027 vs mid.
   .002. Taiwan .06 vs .195 (live blog had no quote) gained .034.
 - Dec 3 Huang set final for 9 of 10 rows (H200 `cfe83a97f219` still open): net dBrier about
   +.053.
+- Counterfactual ledger, wide-spread-veto forecast rows settled this tick (neither would
+  have qualified even with the veto lifted, so the CF pnl is 0):
+
+| Row | Side | Edge at ask | CF result | CF pnl |
+|---|---|---|---|---|
+| Huang "Secretary of Commerce" (`02a6de95b724`, WSV, superseded) | No | -0.090 (No ask .97 vs own .88) | won No (would not have qualified) | 0.00 |
+| Huang "Taiwan" post-event (`9e08a8635376`, WSV) | No | -0.040 (No ask .98 vs own .94) | won No (would not have qualified) | 0.00 |
