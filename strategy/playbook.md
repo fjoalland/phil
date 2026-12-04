@@ -12667,3 +12667,20 @@ settled, mean dBrier +.027 vs mid.
 | SWBI beat >0.09 (`3456779a2e90`, OVV) | No | +0.281 (No ask .069 vs own .35) | yes side won, No lost | -5.00 |
 | Huang "H200" (`9092444be389`, WSV, superseded) | No | -0.140 (No ask .84 vs own .70) | won No (would not have qualified) | 0.00 |
 | Huang "H200" post-event (`cfe83a97f219`, WSV) | No | -0.040 (No ask .99 vs own .95) | won No (would not have qualified) | 0.00 |
+
+### RETRO-20261204-0810 (cloud): RBI Dec 4 50bp ladder + Nov30 leader calls
+
+- Central-bank size ladders (n=1, RBI Dec 4 hiked 50 to 6.0%): when a credible domestic
+  minority camp (here SBI Research, about 20-30% of polled economists) calls the larger move
+  AND the inflation print sits above the target ceiling, do not record the tail leg below the
+  book's mid. Late consensus polls for the modal size are already priced in. Superseding
+  toward them (`aeb3be12da25` .21 vs .245, `cc8457c28eef` .75 vs .74) cost +.069 dBrier,
+  while the earlier rows beat the mid. Revisit at n>=3 ladders.
+- Counterfactual ledger rows settled this tick:
+
+| Row | Side | Edge at ask | CF result | CF pnl |
+|---|---|---|---|---|
+| RBI +25 (`0d0f6e00fe4a`, OVV, superseded) | No | +0.100 (No ask .08 vs own .18) | won No | **+57.50** |
+| Trump–von der Leyen by Nov30 (`fdaa673c4bc8`, WSV) | No | +0.070 (No ask .58 vs own .65) | won No | +3.62 |
+| Trump–Zelenskyy by Nov30 (`af9cb54d5428`, WSV, superseded) | No | +0.030 (No ask .32 vs own .35) | won No (would not have qualified) | 0.00 |
+| Google Year in Search by Dec3 (`b63c0a59bfb0`, wide-spread) | No | -0.070 (No ask .95 vs own .88) | won No (would not have qualified) | 0.00 |
