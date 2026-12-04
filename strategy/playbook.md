@@ -12653,3 +12653,17 @@ settled, mean dBrier +.027 vs mid.
 |---|---|---|---|---|
 | Huang "Secretary of Commerce" (`02a6de95b724`, WSV, superseded) | No | -0.090 (No ask .97 vs own .88) | won No (would not have qualified) | 0.00 |
 | Huang "Taiwan" post-event (`9e08a8635376`, WSV) | No | -0.040 (No ask .98 vs own .94) | won No (would not have qualified) | 0.00 |
+
+### RETRO-20261204-0010 (cloud): SWBI beat + Huang H200 final
+
+- SWBI beat >0.09 (`3456779a2e90`, OVV) settled Yes. Adj EPS was $0.15, sales +21.8%. That
+  answers the watch item: a thin earnings book at .95 carried information beyond the
+  consensus. The rule is in the earnings section ("pre-release beat market at >=.90").
+- Huang H200 `cfe83a97f219` settled No, so all 10 rows of the Dec 3 Huang set are final.
+- Counterfactual ledger rows settled this tick:
+
+| Row | Side | Edge at ask | CF result | CF pnl |
+|---|---|---|---|---|
+| SWBI beat >0.09 (`3456779a2e90`, OVV) | No | +0.281 (No ask .069 vs own .35) | yes side won, No lost | -5.00 |
+| Huang "H200" (`9092444be389`, WSV, superseded) | No | -0.140 (No ask .84 vs own .70) | won No (would not have qualified) | 0.00 |
+| Huang "H200" post-event (`cfe83a97f219`, WSV) | No | -0.040 (No ask .99 vs own .95) | won No (would not have qualified) | 0.00 |
