@@ -12695,3 +12695,19 @@ settled, mean dBrier +.027 vs mid.
 | Trump–von der Leyen by Nov30 (`fdaa673c4bc8`, WSV) | No | +0.070 (No ask .58 vs own .65) | won No | +3.62 |
 | Trump–Zelenskyy by Nov30 (`af9cb54d5428`, WSV, superseded) | No | +0.030 (No ask .32 vs own .35) | won No (would not have qualified) | 0.00 |
 | Google Year in Search by Dec3 (`b63c0a59bfb0`, wide-spread) | No | -0.070 (No ask .95 vs own .88) | won No (would not have qualified) | 0.00 |
+
+## 2026-12-04 16:10Z: NFP Nov ladder settled (-6k); sourced-sd exit test MET (LIGHT, cloud, RETRO-20261204-1610)
+
+- **Exit test for `ladder-sd-forecast-only` (RETRO-20261201-1810): MET.** The NFP Nov ladder
+  (sd 95K from the sourced 2026 consensus-miss series, n=10, forexfundamentals) netted
+  −.101 dBrier over its 7 legs against the book. The print was −6k, in the <25k leg I had
+  above the book (.19 vs .12).
+- **Rule change (in force now):** a consensus-centred econ ladder whose sd comes from a
+  **sourced** consensus-miss series (release, years, and source written in the note) may
+  BET sd/shape legs again under the normal gates. The >0.10 outside-view veto, min_edge
+  and max_spread all still apply. Ladders with an unsourced or "convention" sd (the ISM
+  Nov mechanism) stay `ladder-sd-forecast-only`.
+- **Re-arm (n=1 guard):** if the first 2 sourced-sd ladder BETS after this lift both
+  lose, or the next sourced-sd ladder nets dBrier > 0, the bar returns for all ladders.
+  CF of the two barred legs on this ladder was −$3.51 (75-100k No +1.49, 150k+ Yes −5.00).
+  The evidence is calibration, not PnL.
