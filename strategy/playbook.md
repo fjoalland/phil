@@ -1699,6 +1699,18 @@ Prefer, in order:
      estimate stays near the historical beat base rate (large caps beat
      ~75-85%), never below .50 on one low source. n=1, date/source rule
      only.
+   - **A pre-release beat market at >=.90 is information, not a fade
+     (RETRO-20261204-0010, SWBI `3456779a2e90`, est .65 vs mid .955, Yes,
+     dBrier +0.12).** I priced SWBI at the outside-view beat rate because
+     the strike sat at the top of consensus; the market sat at .955 all
+     day on a $124 book and the print was adj $0.15 vs $0.09 strike, sales
+     +22% vs a ~+10% guide. Thin book or not, a mid >=.90 before the print
+     means someone has the demand signal (NICS/channel checks, sector
+     prints) I did not look for. Rule: before recording an estimate more
+     than .20 below such a mid, search for the leading indicator the
+     crowd is reading; if none is found, record no more than .15 below the
+     mid (DG .94/.90 and MRNA .88/.88 were the agreeing cases). The OVV
+     that blocked the No bet worked as designed. n=1.
    - **Strike set above consensus: model the surprise, not the beat rate
      (RETRO-20261028-1415, LH `2eb46b1d835a`, est .40 vs mid .375, No,
      dBrier +0.019).** When the market's fixed strike sits above every
