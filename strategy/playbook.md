@@ -12711,3 +12711,20 @@ settled, mean dBrier +.027 vs mid.
   lose, or the next sourced-sd ladder nets dBrier > 0, the bar returns for all ladders.
   CF of the two barred legs on this ladder was −$3.51 (75-100k No +1.49, 150k+ Yes −5.00).
   The evidence is calibration, not PnL.
+
+## 2026-12-04 20:10Z: Nov27-Dec4 postcount + Brenda #1 + TikTok settled, 5 forecasts (LIGHT, cloud, RETRO-20261204-2010)
+
+- Net dBrier +.103, and Trump TS 60-79 (`00920eeebbff`, .40 vs .485, Yes) accounts for +.095
+  of it. **Trump TS reach legs (n=2, one window):** when a leg needs +k or more posts
+  before close, do not shade below the equal-weight mixture. When the same-clock sample has
+  n<10, weight the full-day Poisson component at least as heavily as that sample. The 40-59
+  row (`42d627cd675f`) and the 60-79 row both underestimated the Dec 3-4 surge. Revisit at n>=4.
+- kworb near-locked chart rows: Brenda #1 (.90/.92) and Mariah #2 (.90/.94) were both slightly
+  underconfident. When the gap is more than about 1.5x the plausible swing, record .93 or higher
+  (n=2, working note).
+- Counterfactual ledger rows settled this tick:
+
+| Row | Side | Edge at ask | CF result | CF pnl |
+|---|---|---|---|---|
+| TikTok Pro #1 Dec4 (`f53afaa4dbdb`, WSV) | Yes | -0.120 (Yes ask .92 vs own .80; No ask .39 vs .20) | won Yes (would not have qualified) | 0.00 |
+| Trump TS 60-79 Nov27-Dec4 (`00920eeebbff`, category-bar) | No | +0.050 (No ask .55 vs own .60) | Yes won, No lost | -5.00 |
