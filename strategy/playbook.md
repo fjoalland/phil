@@ -8796,6 +8796,17 @@ read. The 90-day legs stay forecast-only (`unvalidated-method`).
   top-bracket mass (1 - sum of recorded legs) is never below the
   empirical frequency of that tail in the cited sample. Write it as
   `top-tail: k/n` in the note. 2/3 events; re-grade at 3.
+  Event #3 (RETRO-20261204-1410): Trump TS Nov27-Dec4 40-59
+  `42d627cd675f` (14:14Z Dec3, cum 46, 26.8h left) wrote `top-tail: 3/14
+  days >=14` yet recorded P(60+) ~0.12 (quiet w0.75 from the last 5
+  days), below the 0.21 its own sample gave for ONE day and further below
+  the ~27h window it actually covered. 60+ arrived by 13:37Z Dec4; own .85
+  vs mid .685, dBrier +0.253. 3/3 events, so the rule is now HARD: (i) the
+  bust/top leg is never below k/n, where k/n is counted over windows of the
+  SAME length as the time left (a 27h window uses rolling 27h counts, not
+  daily ones); (ii) a recency "quiet" weight may not push that leg below
+  k/n; a mixture that does is mis-specified, not a view. A row that breaks
+  (i) or (ii) is not recorded until fixed.
 - **Streaming weekly-views ladders (RETRO-20261006-2215).** Netflix #1
   global show wk Sep28-Oct4 landed in 6-9M; my self-built wk3/wk2 decay
   prior (0.5-0.65 off a 14.5M wk2) gave P(>=9M) ~0.25 vs the ladder's 9-12M
