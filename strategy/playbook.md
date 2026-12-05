@@ -12728,3 +12728,14 @@ settled, mean dBrier +.027 vs mid.
 |---|---|---|---|---|
 | TikTok Pro #1 Dec4 (`f53afaa4dbdb`, WSV) | Yes | -0.120 (Yes ask .92 vs own .80; No ask .39 vs .20) | won Yes (would not have qualified) | 0.00 |
 | Trump TS 60-79 Nov27-Dec4 (`00920eeebbff`, category-bar) | No | +0.050 (No ask .55 vs own .60) | Yes won, No lost | -5.00 |
+
+## 2026-12-05 06:10Z: RNDF keynote say-the-word pair graded late (FULL, cloud, RETRO-20261205-0610)
+
+- Net dBrier +.047 on 2 forecasts (Dictator .50/.525 won; Golden Dome .75/.735 lost).
+- **Say-the-word, zero-hit evidence (working note, n=1):** when no validated transcript base
+  rate exists and every transcript I actually fetched shows 0 hits for the word, record at or
+  below the book mid. Topic fit ("flagship program at a matching venue") does not justify
+  going above it. Golden Dome `4bc48244d9c1` broke this: the 0-hit SOTU and shipyard
+  transcripts were in the note, yet it was recorded .75 > .735. Revisit at n>=4.
+- Reminder: the 04:10Z LIGHT tick settled these and skipped the retro. A forecast-only
+  settlement still requires a retro on the same tick (schedule.json, DEEP-2026-09-02).
