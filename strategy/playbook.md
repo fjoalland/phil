@@ -12739,3 +12739,16 @@ settled, mean dBrier +.027 vs mid.
   transcripts were in the note, yet it was recorded .75 > .735. Revisit at n>=4.
 - Reminder: the 04:10Z LIGHT tick settled these and skipped the retro. A forecast-only
   settlement still requires a retro on the same tick (schedule.json, DEEP-2026-09-02).
+
+## 2026-12-05 18:10Z: AAA touch-low wk Nov30 WSV row settled (LIGHT, cloud, RETRO-20261205-1810)
+
+- `71e2a45e4406` own .94 vs mid .695, Yes, dBrier -.089. The sd walk plus haircut beat a
+  non-coherent wide book (.50/.89). The coherent-repricing rule applies only to tight ladders,
+  so it was correctly not invoked. No gate change.
+- Counterfactual ledger row settled this tick (figures from `core/counterfactual.py ledger --rows`):
+
+| Row | Side | Edge at ask | CF result | CF pnl |
+|---|---|---|---|---|
+| AAA $3.48 Low wk Nov30 (`71e2a45e4406`, WSV) | Yes | +0.050 (Yes ask .89 vs own .94) | won Yes | +0.62 |
+
+wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.07. The veto remains net-saving.
