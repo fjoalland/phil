@@ -12752,3 +12752,13 @@ settled, mean dBrier +.027 vs mid.
 | AAA $3.48 Low wk Nov30 (`71e2a45e4406`, WSV) | Yes | +0.050 (Yes ask .89 vs own .94) | won Yes | +0.62 |
 
 wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.07. The veto remains net-saving.
+
+## 2026-12-07 14:10Z: Iran ceasefire chain + Israel govt + 7 skips settled, 14 forecasts (FULL, cloud, RETRO-20261207-1410)
+
+- Iran "effective ceasefire by Nov 22" chain (6 rows, one event): clause reading (14-day
+  no-strike window must START by deadline) beat headline-driven book, net dBrier -.49. Bars
+  (category-bar news, process-shape-bar) kept us out; `news` bets remain 0/6, so one event
+  does not lift them. Logged as evidence for a clause-start-date carve-out IF a second
+  independent event repeats it (pre-registration, n=1/3).
+- Israel govt by Dec 6 .15 vs .30 No (-.068): not chasing the stale-index .835 book move was right.
+- Scheffler Hero R2 lead .50 vs .55 won (+.048): book's 36-hole-lead conversion prior beat our shade; n=1, no rule.
