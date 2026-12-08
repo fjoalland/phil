@@ -12791,3 +12791,16 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
   .95 vs mid .77 from the 99.8% count plus D'Hondt last-seat arithmetic
   won (-.048), after PP 15-21 at 99.84% (-.011). Keep recording off the
   count when one exists; it remains no-edge whenever the ask is ~.99.
+
+## 2026-12-08 16:10Z: PortWatch week Nov 30 settled, book right again; floor tool (FULL, cloud, RETRO-20261208-1610)
+
+- **0-published-days PortWatch rows MUST use `strategy/tools/pw_shrink.py`** (`--raw X --mid M
+  --days D`) and paste its line into the note. Evidence: 5 Nov-30-week rows crossed the
+  mandatory one-third floor by hand; those rows net +.673 dBrier vs +.231 for compliant rows.
+  Family-week tally (0 days): book 6 / mine 2. Fraction stays one-third; if the next two
+  compliant family-weeks also go to the book, tighten to one-sixth.
+- **Do not extrapolate a multi-week decline into an unpublished week** (again): Hormuz any-day
+  5+/7+, Suez 290+, Panama 195+, Mandeb 185+ all settled Yes after "trend down" reads.
+  The Dec 1 "Mandeb: last 2 weeks only" note is withdrawn; centre on the 5-8 week mean.
+- **Any-day max rows: capped at the mid** (pre-registered Dec 1 clause fired: Mandeb 36+ wk Nov 30
+  .30 vs .24 lost, second above-mid any-day loss in a row). Record est_prob <= mid.
