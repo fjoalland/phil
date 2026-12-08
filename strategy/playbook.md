@@ -12775,3 +12775,19 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
   count (>=99% escrutado) is an above-book input (PP 15-21 `475e4a6f8551` .96 vs .89 won,
   -.011).
 - Podemos 0 seats `710a7f20b97b` .63 vs .65 won (+.014): noise.
+
+## 2026-12-08 12:10Z: Spain GE Basque/Biscay "most seats" forecasts settled (FULL, cloud, RETRO-20261208-1210)
+
+- **Ordinal "most seats" rows follow the seat-band rule on poll means.**
+  Pre-election, a poll mean that pushes an ordinal (most seats / second
+  place) row ABOVE the book records at the book mid, as seat-band rungs do
+  since RETRO-20261208-1010. Evidence: Bildu most seats Basque Country .61
+  vs mid .58 lost (+.036), the 3rd Spain-GE row where a Basque poll mean
+  above the book lost (with PNV 4 / PNV <4); the polls overstated the
+  nationalist parties against PSE. Small below-mid shading on the field
+  (PNV .15/.21, Bildu .42/.45 in Biscay) beat the mid. n=1 election; re-open
+  if a later election shows above-book poll-mean ordinal rows winning.
+- **Near-final official count carve-out: 2/2.** PSOE most seats Biscay
+  .95 vs mid .77 from the 99.8% count plus D'Hondt last-seat arithmetic
+  won (-.048), after PP 15-21 at 99.84% (-.011). Keep recording off the
+  count when one exists; it remains no-edge whenever the ask is ~.99.
