@@ -12804,3 +12804,18 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
   The Dec 1 "Mandeb: last 2 weeks only" note is withdrawn; centre on the 5-8 week mean.
 - **Any-day max rows: capped at the mid** (pre-registered Dec 1 clause fired: Mandeb 36+ wk Nov 30
   .30 vs .24 lost, second above-mid any-day loss in a row). Record est_prob <= mid.
+
+- Counterfactual ledger, wide-spread-veto rows settled 2026-12-08 15:4x-15:5xZ (PortWatch
+  week Nov 30; tabled late at 20:10Z after reconcile.py check 5 flagged them):
+
+| Row | Veto | CF fill (own side at ask) | Result |
+|---|---|---|---|
+| Panama 27+ (`93a2a60c91d9`) | wide-spread-veto | Yes @.56, edge +.14 | won, CF +$3.93 |
+| Panama 26+ (`558152ed2765`) | wide-spread-veto | Yes @.90, edge -.02 (no bet) | won, CF $0 |
+| Panama 29+ (`77b6dca99c3e`) | wide-spread-veto | No ask .96 outside [.02,.95], no CF fill | Yes lost (No side right), CF $0 |
+| Malacca 210+ (`4f17d2462c24`) | wide-spread-veto | Yes @.78, edge +.08 | won, CF +$1.41 |
+| Suez 40+ (`3eebed680279`) | wide-spread-veto | Yes @.71, edge +.21 | won, CF +$2.04 |
+| Mandeb any-day 36+ (`5a6b1faa29ea`) | wide-spread-veto | Yes @.40, edge -.10 (no bet) | lost, CF $0 |
+
+  Net: the veto cost +$7.38 this week (3 fillable CF bets, 3W). One week, n=3: no change
+  to the veto; it stays net-saving lifetime (-$172.07 CF at 12-07).
