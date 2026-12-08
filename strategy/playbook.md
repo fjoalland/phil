@@ -12762,3 +12762,16 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
   independent event repeats it (pre-registration, n=1/3).
 - Israel govt by Dec 6 .15 vs .30 No (-.068): not chasing the stale-index .835 book move was right.
 - Scheffler Hero R2 lead .50 vs .55 won (+.048): book's 36-hole-lead conversion prior beat our shade; n=1, no rule.
+
+## 2026-12-08 10:10Z: Spain GE seat-band rows settled, 4 forecasts (FULL, cloud, RETRO-20261208-1010)
+
+- **Seat-band rule extended to pre-election poll means.** PNV exactly-4 `b0181f29cd26`
+  (.36 vs .295, No) and PNV <4 `6391b88c259d` (.54 vs .5775, Yes) both lost to the mid
+  (+.076 combined) even after the half-gap shade: the poll mean said 4, the book priced
+  the Alava marginal-seat risk and won. The rule now rests on 8/8 book-deviating
+  seat-band rows lost across 3 elections (net +0.533 dBrier). New rule: a seat-band rung
+  whose only input is a poll mean or seat-projection poll (pre-election or exit) records
+  AT the book mid, not half-gap. Carve-out unchanged and confirmed: a near-final official
+  count (>=99% escrutado) is an above-book input (PP 15-21 `475e4a6f8551` .96 vs .89 won,
+  -.011).
+- Podemos 0 seats `710a7f20b97b` .63 vs .65 won (+.014): noise.
