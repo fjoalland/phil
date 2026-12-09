@@ -12837,3 +12837,13 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
 - **Central-bank decisions where every named sell-side call and the governor's guidance agree:
   record at the mid** (RBNZ Dec 9: .85/.14 shaded toward the dissent, both legs lost small; n=1
   decision). Shade only on a sourced post-guidance change (swap print, data surprise).
+
+## 2026-12-09 08:10Z: Google YIS 2026 release-date rows settled (FULL, cloud, RETRO-20261209-0810)
+- YIS release-date markets: a regional Year in Search post (AU/NZ auto-publish at local midnight)
+  is NOT evidence the global hub is imminent; its datePublished is the coordinated global date.
+  Record against that date and confirm only on the global hub URL itself (`/year-in-search/<yr>/`
+  returning 200 with the year's lists). Evidence: `591952fb8511` .35 vs mid .22 lost (+.074);
+  the hub went live US-date Dec 9, the NZ post's date.
+- YIS ranking families (Top-5 / #1 by category): once the global hub publishes, the book absorbs
+  the lists within ~1-3h (all asks within .03 of the answer at 08:12Z Dec 9). Forecast-only after
+  release; no info-race bet unless an ask still sits >= min_edge from a list entry with a tight book.
