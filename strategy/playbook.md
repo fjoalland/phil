@@ -12819,3 +12819,21 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
 
   Net: the veto cost +$7.38 this week (3 fillable CF bets, 3W). One week, n=3: no change
   to the veto; it stays net-saving lifetime (-$172.07 CF at 12-07).
+
+## 2026-12-09 04:10Z: China Nov CPI + RBNZ settled; record-at-mid compliance (FULL, cloud, RETRO-20261209-0410)
+
+| Row | Veto | est / mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|---|
+| China CPI Nov y/y 0.5-0.6 (`ec07e6d09210`) | outside-view-veto | .45 / .565 | No | +.110 | Yes | **-5.00** |
+
+  OVV mechanical: 333 rows, 323 trd, 135W/188L, +$310.60 (No +268.77, Yes +41.83; sum OK).
+  The veto saved $5.00. No gate change.
+
+- **China NBS CPI rule compliance (5th loss in 5 off-mid reads, 4 prints).** `ec07e6d09210`
+  recorded .45 vs mid .565 on a self-declared "guessed sd, no sourced nowcast", against the
+  2026-11-09 rule. The rule now covers m/m legs too (`56bf728add8d` .80 vs .85, base-rate only,
+  lost). **Before recording any China CPI row off the mid, the note must quote the non-TE
+  consensus source by name and number; if it cannot, est_prob = mid.** Ladder views go in the note.
+- **Central-bank decisions where every named sell-side call and the governor's guidance agree:
+  record at the mid** (RBNZ Dec 9: .85/.14 shaded toward the dissent, both legs lost small; n=1
+  decision). Shade only on a sourced post-guidance change (swap print, data surprise).
