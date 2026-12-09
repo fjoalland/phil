@@ -12857,3 +12857,8 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
   on a .24/1.0 book alone gives -.58), with zero tradeable edge (asks within .03 of the answer).
 - Regional YIS lists as proxies for the global Top-5: 1-1 (Clancy NZ missed, Haaland DE hit),
   both priced the same by the market. Weak evidence only; never a bet basis by itself.
+
+## 2026-12-09 18:10Z: BoC Dec 9 hike forecasts settled (FULL, cloud, RETRO-20261209-1810)
+- Central-bank "all calls + OIS agree -> record at the mid" rule: 2nd decision (BoC +25bp; 4 rows
+  within .025 of the mid, net dBrier -.003). The only below-book shade (.90 vs .925, 6/6 banks hike)
+  cost +.004, the same direction as RBNZ. Count now n=2 decisions, both supporting at-mid.
