@@ -12862,3 +12862,9 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
 - Central-bank "all calls + OIS agree -> record at the mid" rule: 2nd decision (BoC +25bp; 4 rows
   within .025 of the mid, net dBrier -.003). The only below-book shade (.90 vs .925, 6/6 banks hike)
   cost +.004, the same direction as RBNZ. Count now n=2 decisions, both supporting at-mid.
+
+## 2026-12-09 22:10Z: FOMC Dec 9 forecasts settled (FULL, cloud, RETRO-20261209-2210)
+- Central-bank at-mid rule: 3rd decision (FOMC +25bp 12-0; `3022f66c20ed` .92/.94 and
+  `47959893cc81` no-dissent .68/.69, both Yes, net dBrier +.009). 3/3 decisions now support
+  recording at the mid; tail shades lost small every time. Extended to dissent/vote-split legs:
+  record at the mid unless a named voter has publicly signalled a dissent.
