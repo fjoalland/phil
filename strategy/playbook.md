@@ -12847,3 +12847,13 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
 - YIS ranking families (Top-5 / #1 by category): once the global hub publishes, the book absorbs
   the lists within ~1-3h (all asks within .03 of the answer at 08:12Z Dec 9). Forecast-only after
   release; no info-race bet unless an ask still sits >= min_edge from a list entry with a tight book.
+
+## 2026-12-09 12:10Z: YIS ranking forecasts settled, known-answer artifact (FULL, cloud, RETRO-20261209-1210)
+- Known-answer rows: a forecast recorded after the resolving fact is public (e.g. the YIS hub
+  live), against a wide book, scores a large negative dBrier against the record-time MID even
+  though the ask had already absorbed the answer. Still record them (5b), but start the note
+  with `known-answer;` and exclude them when a retro or deep retro reads forecast brier_delta as
+  a skill signal. Evidence: 7 post-release YIS rows, combined dBrier -.80 (Norris .98 vs mid .24
+  on a .24/1.0 book alone gives -.58), with zero tradeable edge (asks within .03 of the answer).
+- Regional YIS lists as proxies for the global Top-5: 1-1 (Clancy NZ missed, Haaland DE hit),
+  both priced the same by the market. Weak evidence only; never a bet basis by itself.
