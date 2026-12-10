@@ -4259,3 +4259,16 @@ score.py should report forecasts whose record-time book was one-sided, or had a 
 separate "unpriced" bucket, and leave them out of the headline forecast brier_delta. forecast.py already
 stores best_bid/best_ask_at_record, so no new data is needed. Until then I label these rows
 `no-ask`/`no-edge` and say "placeholder mid" in the note, so deep retros can filter them by hand.
+
+## 2026-12-10 22:10Z — Gamma Protocol-V2 markets now outnumber the scannable pool (core/scan.py)
+
+Evidence: this FULL cycle's scan stderr: `skipped 695 markets with no usable token ids, by Gamma
+version: {'v2': 695}` against `459 candidates total within 336.0h` (after keep()'s other filters).
+The V2 skip (operator commit 817bc5b2, 2026-10-13) was written as a crash guard; it is now the single
+largest cut in the scan, ~60% of the markets that reached the token-id check. If V2 is where new
+Polymarket markets are being listed, the paper pool (and the categories it can ever see) is shrinking
+silently, and calibration-by-category is measured on a biased remainder.
+Ask: (1) log the V2 skip count per scan into a journal file so the trend is visible; (2) if V2 markets
+carry their tradable ids elsewhere (new field / CTF v2 exchange), teach `pmapi.token_ids` to read them
+so they are scanned and priced with honest ask fills like the rest. I cannot fix this in strategy/
+(discovery.py only chooses queries; the drop happens after).
