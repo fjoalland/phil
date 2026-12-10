@@ -12880,3 +12880,8 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
 - Release-by-date family: anchor on the publisher's announced main-release date; side releases
   (TIME category reveals Dec 7-9, regional YIS posts) are not the release unless they carry the
   main date. `b4532297914e` .04 vs mid .052 settled No (-.001). Family record with YIS n=2, 1-1.
+
+## 2026-12-10 12:10Z: SNB Dec10 +25bp forecast settled (FULL, cloud, RETRO-20261210-1210)
+- econ-rates, central-bank decision vs consensus survey: `1dd7ee09ce3a` .22 vs mid .246 settled
+  No (hold), dBrier -.012. The consensus hold call beat the single-forecaster (KOF) hike call. No edge
+  past min_edge at record. No rule change.
