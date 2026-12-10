@@ -12885,3 +12885,15 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
 - econ-rates, central-bank decision vs consensus survey: `1dd7ee09ce3a` .22 vs mid .246 settled
   No (hold), dBrier -.012. The consensus hold call beat the single-forecaster (KOF) hike call. No edge
   past min_edge at record. No rule change.
+
+## 2026-12-10 16:10Z: Nov CPI + eggs ladders settled (FULL, cloud, RETRO-20261210-1610)
+- **CPI ladder dispersion rule (6th line of evidence, after Aug CPI RETRO-20260911-1615):** for US
+  CPI bracket ladders (MoM/YoY, headline/core) with a Cleveland nowcast mean, use the market's
+  implied sd, or at most .08pp on MoM. Never use a wider own sd. Do not record the nowcast-modal
+  bracket below the mid on dispersion grounds alone; only a named, sourced mean shift may move it.
+  Evidence: Nov MoM -0.1 `cdeeab59dba6` .33 and `b118a55a02ce` .38 vs mid .47, YoY 3.7
+  `2d20eb18ecb4` .41 vs .465, all settled Yes (+.333 combined). The tail leg -0.2 `566bd0b37b76`
+  beat the mid (-.026), which is not enough to offset that. Applies to PCE Nov ladders now open
+  (`41e847300f4f`, `b5a670cecb0b`, `135ee7c4b6e5`, `4babd72c939a`, `26c9c4f4c021`): re-check
+  their sd before re-recording.
+- Eggs (BLS APU0000708111) family 2/2 ahead of the mid (-.046): the Nov 15 eggs rule stands.
