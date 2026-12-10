@@ -12897,3 +12897,16 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
   (`41e847300f4f`, `b5a670cecb0b`, `135ee7c4b6e5`, `4babd72c939a`, `26c9c4f4c021`): re-check
   their sd before re-recording.
 - Eggs (BLS APU0000708111) family 2/2 ahead of the mid (-.046): the Nov 15 eggs rule stands.
+
+## 2026-12-10 20:10Z: Jan-Fed "favored on Dec 10" snapshot settled (FULL, cloud, RETRO-20261210-2010)
+
+| Row | Veto | CF fill (own side at ask) | Result |
+|---|---|---|---|
+| Jan Fed Hike25 favored Dec10 (`40f5293514ff`) | wide-spread-veto | Yes @.71, edge +.23 | won, CF +$2.04 |
+| Eggs Nov 2.40-2.50 (`4bb0318c26df`) | wide-spread-veto | No @.67 vs own .67, edge .00 (no bet) | No won, CF $0 |
+| Google Year in Search by Dec 8 (`75d7cd40adbe`) | wide-spread-veto | No ask .989 outside [.02,.95], no CF fill | No won, CF $0 |
+
+  wide-spread-veto lifetime (tool): 265 settled, 204 fillable, 107W/97L, CF -$164.63. Net-saving; no change.
+  Pattern note (n=1): a "which outcome is favored in market Y at time T" question lags Y after a
+  decisive catalyst (FOMC hike -> Y repriced to a ~40pt gap, this book sat .49/.71). When Y's gap
+  is already decisive with <24h to T, check this book for a tight-spread fill each cycle until T.
