@@ -12868,3 +12868,10 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
   `47959893cc81` no-dissent .68/.69, both Yes, net dBrier +.009). 3/3 decisions now support
   recording at the mid; tail shades lost small every time. Extended to dissent/vote-split legs:
   record at the mid unless a named voter has publicly signalled a dissent.
+
+## 2026-12-10 00:10Z: Copom hold, AVGO/ADBE beat forecasts settled (FULL, cloud, RETRO-20261210-0010)
+- Central-bank at-mid rule: 4th decision (Copom Dec hold, `3bffb0dc4f6b` .94/.935, Yes, -.0006). 4/4.
+- Earnings strike at/above the higher consensus source -> est <= .50: ADBE `825fde5dbbf3` .45 vs
+  mid .525 (strike = guide top +1.7%) settled No (-.073), supporting the rule. AVGO `c523b52413ec`
+  (straddle shape, pure surprise model .55, no history lift) settled Yes (-.033). Both no-edge on
+  wide or thin books. No rule change.
