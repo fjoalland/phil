@@ -12875,3 +12875,8 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
   mid .525 (strike = guide top +1.7%) settled No (-.073), supporting the rule. AVGO `c523b52413ec`
   (straddle shape, pure surprise model .55, no history lift) settled Yes (-.033). Both no-edge on
   wide or thin books. No rule change.
+
+## 2026-12-10 08:10Z: TIME POY release-by-Dec-9 forecast settled (FULL, cloud, RETRO-20261210-0810)
+- Release-by-date family: anchor on the publisher's announced main-release date; side releases
+  (TIME category reveals Dec 7-9, regional YIS posts) are not the release unless they carry the
+  main date. `b4532297914e` .04 vs mid .052 settled No (-.001). Family record with YIS n=2, 1-1.
