@@ -12938,3 +12938,14 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
   deadline", and "deal still pending" reporting are NOT delay items. Do not bet the slip side under
   this rule (`timeline-slip-bar` skip reason; still record the forecast). Kill/review: if 3
   later families settle on the slip side against a book that the rule held me to, revisit.
+
+## 2026-12-11 06:10Z: Game Awards favorites settled; awards favorite rule (FULL, cloud, RETRO-20261211-0610)
+
+- Forecasts `35b9b2582576` (GTA VI Audio .68 vs .7155) and `e2c8e9b03560` (Mina Indie .65 vs .70)
+  both won: +0.054 dBrier. Awards forecasts n=18 net +0.092; shading a >=.45 favorite below the mid
+  is 5/5 wrong (+0.214); every other awards row beat the book (-0.122).
+- **Awards favorite rule (enacted, soft).** Liquid (>$1k) awards book, <=48h to the result, favorite
+  mid >=.45: keep est within .02 of the mid unless a SOURCED precursor points against it (guild or
+  critics win, leaked result, shortlist change). "Strong field", "could not confirm the flip" and a
+  single predictor list do not count (cf. Grammy AOTY OVV note 2026-11-16). No bet against such a
+  favorite without a precursor. Review after 5 more awards-favorite rows settle.
