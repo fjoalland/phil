@@ -12963,3 +12963,15 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
   Postcount late-window tally: same-clock component (.25) right, recent-rate Poisson (.60) wrong, and
   the mid-shrink diluted a correct read. n=1, no weight change. The 12:10Z tick skipped this grade
   ("no bet settled"). Forecast-only settlements still require a same-tick retro (schedule.json rule).
+
+## 2026-12-11 20:1xZ: UFO-files-by-Dec15 OVV row backfilled into the counterfactual ledger (FULL, cloud)
+
+reconcile.py check 5 flagged it. Row `09e094e451b2` (outside-view-veto, est .55 Yes) settled Yes at
+14:38Z. The 16:10Z cycle logged the win but left the row out of this ledger. Against the book
+(.90/.924) the claimed edge was on No: own No .45 vs No ask ~.10, about +.35. The veto blocked
+that No trade, and the read lost on the outcome, so the veto saved $5. No gate change. This is
+one more point that the fact-finality veto on a liquid book ($20k) earns its keep.
+
+| Row | Side | Edge at ask | CF result | CF pnl |
+|---|---|---|---|---|
+| Trump UFO files by Dec15 (`09e094e451b2`, OVV) | No | +0.35 (No ask ~.10) | lost | -5.00 |
