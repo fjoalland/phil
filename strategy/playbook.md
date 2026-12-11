@@ -1319,6 +1319,13 @@ neutral.** The ~23h-out full-set read put <40 at .10 vs .174 and lost
 Tally: book 3, counter 2, neutral 2. No rule change. Label Musk/xtracker
 rows `social-media-postcount` (the Nov10 rows drifted to
 `countable-metric`). Re-grade at 10 events.
+**Graded (RETRO-20261211-2010, Trump TS Dec4-11 weekly 100-119, 2 rows): book won,
+sum +0.069.** The ~34h-out .59 came from a bootstrap over overlapping 34h windows drawn from
+ONE week (n=101 nominal). That bootstrap carried the early-week pace through a live slowdown
+(15, 8, 0 per day), and the slowdown held (+0.072). The 23h-out recent-rate read matched the
+book (-0.003). Rule: an overlapping-window bootstrap drawn from a single week counts as a
+small set (effective n ~ 1), so the 0.03-of-mid bound applies. Tally: book 4, counter 2,
+neutral 2. Rows labelled `countable-metric` again; use `social-media-postcount`.
 
 **Graded (DEEP-2026-08-14): the prediction above settled correct within
 12 hours.** Both of the model's center-mass brackets resolved No — 120-139
