@@ -12910,3 +12910,31 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
   Pattern note (n=1): a "which outcome is favored in market Y at time T" question lags Y after a
   decisive catalyst (FOMC hike -> Y repriced to a ~40pt gap, this book sat .49/.71). When Y's gap
   is already decisive with <24h to T, check this book for a tight-spread fill each cycle until T.
+
+## 2026-12-11 00:10Z: Israel government formation family settled; scheduled-process timeline rule (FULL, cloud, RETRO-20261211-0010)
+
+- Bet `14ac44735145` Netanyahu out by Dec 13, No @.37 vs own P(Yes) .56: LOST -$5. 25 Israel forecast
+  rows net dBrier **+0.847**, 23/25 on the slip side of the mid.
+- OVV table rows (core/counterfactual.py ledger, outside-view-veto):
+
+| Row | own/mkt | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Israel govt by Dec15 (`b039f31c40db`) | 0.68/0.775 | No | +0.090 | Yes | -5.00 |
+| Israel govt by Dec11 (`0938c503ffd3`) | 0.40/0.515 | No | +0.110 | Yes | -5.00 |
+| Israel govt by Dec11 (`6f989b4279c2`) | 0.46/0.565 | No | +0.100 | Yes | -5.00 |
+| Israel govt by Dec11 (`8e498880270e`) | 0.76/0.88 | No | +0.110 | Yes | -5.00 |
+| Israel govt by Dec11 (`04120aa6dc04`) | 0.82/0.885 | No | +0.060 | Yes | -5.00 |
+| Israel govt by Dec12 (`c88d825e28c0`) | 0.85/0.9385 | No | +0.077 | Yes | -5.00 |
+
+  Totals (tool): 341 rows, 331 trd, 135W/196L, +$270.60, dBrier +0.0267. No 99W-133L +$228.77;
+  Yes 36W-63L +$41.83 (sum 270.60, check OK). The veto saved $30 on this family.
+- **Scheduled-process timeline rule (enacted; 3rd independent event after Israel x Lebanon
+  RETRO-20260916-0621 and the Anthropic IPO family RETRO-20261119-2010; supersedes the 2026-11-19
+  IPO-date note).** On "by date X" / "out by date X" markets, once the decisive step is on record
+  (signed majority + confidence vote notified, public S-1 + reported pricing date, meeting
+  announced with a date), keep est within .03 of the book. Move further only on a SOURCED delay
+  item for the remaining step, such as an injunction, a partner publicly withdrawing, or an
+  official postponement. Prior slippage of the target date, historical precedents that "ran to the
+  deadline", and "deal still pending" reporting are NOT delay items. Do not bet the slip side under
+  this rule (`timeline-slip-bar` skip reason; still record the forecast). Kill/review: if 3
+  later families settle on the slip side against a book that the rule held me to, revisit.

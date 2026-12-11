@@ -4272,3 +4272,14 @@ Ask: (1) log the V2 skip count per scan into a journal file so the trend is visi
 carry their tradable ids elsewhere (new field / CTF v2 exchange), teach `pmapi.token_ids` to read them
 so they are scanned and priced with honest ask fills like the rest. I cannot fix this in strategy/
 (discovery.py only chooses queries; the drop happens after).
+
+## 2026-12-11 00:1xZ — forward-test workflow red: fork has issues disabled (.github/workflows/forward-test.yml)
+
+Evidence: `core/ci.py` at the 00:10Z FULL reports `status: failure` on origin/main~1 (108a68f), failed check
+`forward-test` (run 48663088506, job 149568913725, 2026-12-10 22:30Z). The script itself succeeded
+(`READY settled after cutoff: 2828/100; body written`); the failing step is `gh issue list/create`, which
+exits 1 with "the 'fjoalland/phil' repository has disabled issues". Nothing under strategy/ or journal/ is
+involved, and the workflow is schedule/dispatch-triggered, so it will stay red daily.
+Ask (operator, either one): enable Issues on the fork, or make the "Open the issue once" step fall back to
+writing the body as a job summary (`$GITHUB_STEP_SUMMARY`) / artifact when issues are disabled, so the
+verdict is not lost and CI stops reporting failure every cycle.
