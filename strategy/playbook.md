@@ -12949,3 +12949,10 @@ wide-spread-veto lifetime (tool): 256 settled, 197 fillable, 101W/96L, CF -$172.
   critics win, leaked result, shortlist change). "Strong field", "could not confirm the flip" and a
   single predictor list do not count (cf. Grammy AOTY OVV note 2026-11-16). No bet against such a
   favorite without a precursor. Review after 5 more awards-favorite rows settle.
+
+## 2026-12-11 14:10Z: Musk Dec4-11 340-359 graded one tick late (FULL, cloud, RETRO-20261211-1410)
+
+- Forecast `2a3e88b61d65` est .52 vs mid .59, settled No early (count >359 by 10:42Z): dBrier -0.078.
+  Postcount late-window tally: same-clock component (.25) right, recent-rate Poisson (.60) wrong, and
+  the mid-shrink diluted a correct read. n=1, no weight change. The 12:10Z tick skipped this grade
+  ("no bet settled"). Forecast-only settlements still require a same-tick retro (schedule.json rule).
