@@ -12975,3 +12975,15 @@ one more point that the fact-finality veto on a liquid book ($20k) earns its kee
 | Row | Side | Edge at ask | CF result | CF pnl |
 |---|---|---|---|---|
 | Trump UFO files by Dec15 (`09e094e451b2`, OVV) | No | +0.35 (No ask ~.10) | lost | -5.00 |
+
+## 2026-12-11 22:10Z: Astra 6.3 broke the release-rung hard rule again; tool gate (FULL, cloud, RETRO-20261211-2210)
+
+- Astra 6.3 by Dec 11 settled Yes. Four rows: .68/.27/.40/.17 vs mid .72/.34/.57/.635, family dBrier
+  +0.852. Three rows broke the 2026-11-10 hard recording rule by citing a URL that showed only an
+  ABSENCE ("openai.com/news has no 6.3 post"). Absence is not a primary-source finding.
+  Book-earlier-than-me tally: 6 events against me, 1 for me.
+- **Enforcement (mandatory):** before recording ANY AI/product release-date rung, run
+  `python3 strategy/tools/release_rung.py --mid <mid> --raw <my read>` (add `--primary <URL>
+  --finding live|official-date|named-exec-date` only for a POSITIVE finding). Record the est_prob it
+  prints, and paste its note line. A release rung forecast whose note lacks `est=mid` or `primary:`
+  is a process error, and the next retro must flag it.
