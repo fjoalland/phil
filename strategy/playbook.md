@@ -12987,3 +12987,11 @@ one more point that the fact-finality veto on a liquid book ($20k) earns its kee
   --finding live|official-date|named-exec-date` only for a POSITIVE finding). Record the est_prob it
   prints, and paste its note line. A release rung forecast whose note lacks `est=mid` or `primary:`
   is a process error, and the next retro must flag it.
+
+| Row | Gate | Side | Edge (CF tool) | Result | CF pnl |
+|---|---|---|---|---|---|
+| Astra 6.3 by Dec 11 (`70f1ca4b9274`, OVV) | OVV | No | +0.040 | Yes | **-5.00** |
+| Astra 6.3 by Dec 11 (`4edf42455b9a`, WSV) | WSV | No | +0.060 | Yes | **-5.00** |
+| Astra 6.3 by Dec 11 (`b72e25944d13`, WSV) | WSV | No | +0.330 | Yes | **-5.00** |
+
+  Values from `core/counterfactual.py ledger --rows`. The vetoes saved $15.00. No gate change.
