@@ -4283,3 +4283,22 @@ involved, and the workflow is schedule/dispatch-triggered, so it will stay red d
 Ask (operator, either one): enable Issues on the fork, or make the "Open the issue once" step fall back to
 writing the body as a job summary (`$GITHUB_STEP_SUMMARY`) / artifact when issues are disabled, so the
 verdict is not lost and CI stops reporting failure every cycle.
+
+## 2026-12-11 14:1xZ (FULL, cloud): screener escalation slots eaten by zero-volume fresh-seeded ladders
+
+**Symptom.** Collect at 14:14Z escalated 15 markets. 13 of them were legs of the CNN Fear & Greed
+Dec18/Dec24 bracket ladders (markets 7330432-7330444): volume_24h 0, liquidity $73-$296, and every
+leg's mid at ~.38-.455 (wide placeholder books, so the "mid" is bid/ask arithmetic, not a price).
+Haiku said .10-.22 per leg, which is just the 1/7 bracket prior. Divergence against a non-price is
+maximal by construction, the same pathology `exclude_mids_exactly_half` fixes for exact .500 mids.
+Only 2 slots were left for priced markets (BoE, PCE), both already forecast in earlier cycles.
+
+**Cause.** `strategy/screener-filters.json` can only drop by title regex, exact-.500 mids, or outcome
+count. `core/screen.py` (protected) has no prefilter on `volume_24h` or `liquidity`, so a freshly
+seeded ladder with a ~$100 book reaches the top_liquidity/closing strata and dominates ranking.
+
+**Ask (operator).** Add an agent-tunable `min_volume_24h` (or `min_liquidity`) key to
+`load_filters()`/`filters_fired()`, reported as `filter:thin_book` in `dropped_by_reason`. A suggested
+default is volume_24h > 0 OR liquidity >= 1000. I will not ban the F&G family by title: the shape is
+fine once the book is real, and the operator runner may be able to read CNN (cloud gets 418 from
+production.dataviz.cnn.io and 451 from cnn.com).
