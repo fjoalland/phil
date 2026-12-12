@@ -12995,3 +12995,18 @@ one more point that the fact-finality veto on a liquid book ($20k) earns its kee
 | Astra 6.3 by Dec 11 (`b72e25944d13`, WSV) | WSV | No | +0.330 | Yes | **-5.00** |
 
   Values from `core/counterfactual.py ledger --rows`. The vetoes saved $15.00. No gate change.
+
+## 2026-12-12 02:10Z: music-sales previews sit below the final (FULL, cloud, RETRO-20261212-0210)
+
+| Row | Side | Edge at ask | CF result | CF pnl |
+|---|---|---|---|---|
+| NITROUS 170k+ first week (`efebb96cb9df`, OVV) | No | +0.32 (No ask ~.18, own No .50) | lost | -5.00 |
+
+- Music-sales forecasts are 2/2 with the book right and me below it: HITS Encore 150k+ (.85 vs
+  .95) and NITROUS 170k+ (.50 vs .835). Both settled Yes. Both times I anchored on an early HITS
+  preview as if it were a central estimate.
+- **Recording rule (first-week sales ladders):** an industry PREVIEW projection (HITS
+  Sunday/Monday preview, "range X-Y") does not move est_prob below the ladder mid by itself. Leave
+  the mid only on a FINAL figure or a late-week (Thursday or later) updated projection, and cite it
+  in the note. When the ladder's depth is something "I cannot explain", that is the signal to
+  record at the mid, not halfway to it.
