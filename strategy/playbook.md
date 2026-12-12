@@ -13010,3 +13010,26 @@ one more point that the fact-finality veto on a liquid book ($20k) earns its kee
   the mid only on a FINAL figure or a late-week (Thursday or later) updated projection, and cite it
   in the note. When the ladder's depth is something "I cannot explain", that is the signal to
   record at the mid, not halfway to it.
+
+## 2026-12-12 12:10Z: Spain GE turnout family, 5/5 behind the mid (FULL, cloud, RETRO-20261212-1210)
+
+- Turnout ladder settled at a record (CER ~80, total incl. CERA ~76). I recorded >=70 at .25 (mid .475),
+  then .64 on the 14:00 avance (mid .935), then .95 (mid .9885). Family dBrier vs mid +.477 over 5 rows.
+  >=70 held under both readings of the rule, so the "resolver uses literal votantes/electores incl.
+  CERA" mixture weight (.7) did not cause the miss. The level prior did: it was anchored on 2015-2023
+  turnout history while the book priced the mobilisation.
+- **Recording rule (election turnout/level ladders):** (1) an interpretation mixture over the resolution
+  rule is applied AFTER forming the level distribution, never as a reason to shift its centre; (2) on
+  count day, when an official partial count (avance, early-vote tally) is a record versus the last
+  election at the same hour, record within .10 of the mid on the side the count points to, unless I
+  can name a specific counted-vs-uncounted bias with a number from a primary source. Stacking two
+  unquantified discounts (postal + CERA) against a record avance is the error `58460a9da2a4` made.
+
+| Row | Side | Edge at ask | CF result | CF pnl |
+|---|---|---|---|---|
+| Spain turnout >=70% (`2a59c54a8cb5`, OVV) | No | +0.210 | lost | -5.00 |
+| Spain turnout 66-68% (`3787bb90674d`, OVV) | Yes | +0.070 | lost | -5.00 |
+| Spain turnout 64-66% (`170f74332953`, OVV) | Yes | +0.077 | lost | -5.00 |
+| Spain turnout >=70% avance (`58460a9da2a4`, OVV) | No | +0.290 | lost | -5.00 |
+
+  Values from `core/counterfactual.py ledger --rows`. The vetoes saved $20.00. No gate change.
