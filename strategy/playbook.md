@@ -12377,6 +12377,8 @@ had no tradeable edge.
   autumn polls that favoured the green/independent candidate (New Taipei was the first). For
   Taiwan locals, a single favourable poll does not justify sitting above the book against the
   KMT's structural lean. Family closed at 8 rows, net about -.019; no gate change.
+  Aggregate-count row (DPP most heads ab31ec21e98b, .35 vs .3745, KMT plurality) settled
+  No on Dec 14, -.018 (RETRO-20261214-1412): rule held. Family final n=9, net about -.021.
 - Musk final-12h full-set reads: Nov26-28 06Z n=27 read (.56 vs .635 on 65-89) lost +.060.
   Full-set tally is now 2 for, 2 against (Oct22-24, Oct29-31 / Oct31-Nov2, Nov26-28). No edge
   shown; postcount stays category-barred, forecast-only.
