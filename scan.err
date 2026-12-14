@@ -1,0 +1,7 @@
+scan: discovery.py supplied 4 queries
+scan: query 'liquid-multiday' -> 20 candidates
+scan: query 'by-liquidity' -> 360 candidates
+scan: query 'active-today' -> 50 candidates
+scan: query 'econ-tag' -> 35 candidates
+scan: skipped 573 markets with no usable token ids, by Gamma version: {'v2': 573}
+scan: 465 candidates total within 336.0h
