@@ -13043,3 +13043,12 @@ and RU-UA, every own-below-mid row lost Brier): when the rules count humanitaria
 technical meetings and an in-person exchange (POW swap with ombudsmen, technical talks) is
 scheduled inside the window, set P(qualifies | exchange happens) >= 0.9. The interpretive
 discount alone is never grounds to sit below the mid or fade Yes in this family.
+
+**2026-12-15 18:11Z (RETRO-20261215-1811; 13 RU-UA POW-swap forecasts settled Yes, net dBrier
+-0.047).** Scheduled-process timeline rule amendment. The .03 band defaults to the book (record
+market-agrees at the mid), not to book minus .03. Evidence: the 4 terminal rows sat .03-.07 below the
+book and all lost Brier (+0.035). The Dec15 diplomatic-meeting pair (+0.054) and the Israel govt
+family (23/25 on the slip side) failed the same way. Shading toward the slip inside the band now needs
+the same SOURCED delay item as moving outside it. A cross-market threshold read on the same event is
+still allowed (e.g. "major >=N" vs "any" when the announced size is far above N). Here the 4 major15
+rows above the mid all beat it (-0.089).
