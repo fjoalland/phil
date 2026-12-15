@@ -13035,3 +13035,11 @@ one more point that the fact-finality veto on a liquid book ($20k) earns its kee
 | Spain turnout >=70% avance (`58460a9da2a4`, OVV) | No | +0.290 | lost | -5.00 |
 
   Values from `core/counterfactual.py ledger --rows`. The vetoes saved $20.00. No gate change.
+
+**2026-12-15 14:12Z (RETRO-20261215-1412; 2 RU-UA "any diplomatic meeting by <date>"
+forecasts settled Yes, own .55/.80 vs mid .585/.875, dBrier +.030/+.024).** Rule for the
+"any diplomatic meeting by <date>" family (now 7/7 settled siblings Yes, Israel x Lebanon
+and RU-UA, every own-below-mid row lost Brier): when the rules count humanitarian or
+technical meetings and an in-person exchange (POW swap with ombudsmen, technical talks) is
+scheduled inside the window, set P(qualifies | exchange happens) >= 0.9. The interpretive
+discount alone is never grounds to sit below the mid or fade Yes in this family.
