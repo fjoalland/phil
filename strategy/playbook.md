@@ -13071,3 +13071,10 @@ rows above the mid all beat it (-0.089).
   is in the overround, which is not betable here. (2) Iran Nov30 terminal row .83 vs .875 lost
   +.013. The superseded early below-book rows were also wrong. This confirms the Dec 15
   default-to-book amendment for no-event continuation windows.
+
+## 2026-12-16 18:12Z: Spain GE PP+Vox >=50% vote settled No (RETRO-20261216-1812)
+- **Poll-mean-at-mid rule extended to vote-share thresholds.** `88178e26d40f` .32 vs mid .295
+  lost (+.015) from a poll average of about 49-50. A pre-election bloc/party ">= X% of the vote"
+  row whose only input is a poll average records AT the book mid, the same as the seat-band
+  rungs (RETRO-20261208-1010) and the ordinal rows (RETRO-20261208-1210). Carve-out unchanged:
+  near-final official counts are an above-book input.
