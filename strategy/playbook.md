@@ -13052,3 +13052,13 @@ family (23/25 on the slip side) failed the same way. Shading toward the slip ins
 the same SOURCED delay item as moving outside it. A cross-market threshold read on the same event is
 still allowed (e.g. "major >=N" vs "any" when the announced size is far above N). Here the 4 major15
 rows above the mid all beat it (-0.089).
+
+## 2026-12-16 00:12Z: BCCh Dec hike forecasts settled (FULL, cloud, RETRO-20261216-0012)
+- **Central-bank at-mid rule, 5th decision (BCCh +25bp surprise vs EEE median hold): extended
+  to survey-vs-book disagreements.** If the only reason to shade is a survey median (EEE/EOF,
+  Reuters/Bloomberg poll, economist count) and the book prices the off-consensus outcome at
+  5-35%, record at the mid (`market-agrees`). The survey is already in the price. Shade only on
+  a named input published after the survey that the book has not moved on, and name it in the
+  note. Do not assert "surprises are rare" without counting them. Evidence: `3b670359dc4a`
+  hold .93 vs mid .89 and `9eddbed2b742` hike .17 vs .21, both lost, net dBrier +.138. Every
+  shade away from the mid in this 5-decision series has lost; the at-mid rows were about flat.
