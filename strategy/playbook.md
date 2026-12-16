@@ -13062,3 +13062,12 @@ rows above the mid all beat it (-0.089).
   note. Do not assert "surprises are rare" without counting them. Evidence: `3b670359dc4a`
   hold .93 vs mid .89 and `9eddbed2b742` hike .17 vs .21, both lost, net dBrier +.138. Every
   shade away from the mid in this 5-decision series has lost; the at-mid rows were about flat.
+
+## 2026-12-16 02:12Z: KR unemployment ladder + Iran Nov30 ceasefire settled (RETRO-20261216-0212)
+- **Evidence only, no rule change.** (1) Family-consistency rule held on an econ m/m ladder. The KR
+  SA unemployment rows (increase .45 / unchanged .32 / decrease .22, sum .99) faced a book whose
+  Yes mids summed 1.49 on wide spreads. Net dBrier was -0.139, even though the direction leg lost
+  (+.134). On a blown ladder, record coherent legs and let the wide-spread veto stand; the edge
+  is in the overround, which is not betable here. (2) Iran Nov30 terminal row .83 vs .875 lost
+  +.013. The superseded early below-book rows were also wrong. This confirms the Dec 15
+  default-to-book amendment for no-event continuation windows.
