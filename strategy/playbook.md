@@ -13084,3 +13084,19 @@ rows above the mid all beat it (-0.089).
   / .275) all beat the mid, net dBrier -.064. The input that helped was the notice wording: a
   maintenance-window "temporary flight restriction" with capacity limits is not a general
   closure. n=1 market; revisit if a second airspace-closure market settles the same way.
+
+## 2026-12-17 10:12Z: five settled veto rows backfilled into the counterfactual ledger (FULL, cloud)
+- reconcile.py check 5 flagged them. The settlement ticks graded these rows (KR ladder in
+  RETRO-20261216-0212) but did not add them to this table. The Bitcoin rows' CF entry fell
+  outside [0.02, 0.95], so no trade was possible and the CF pnl is nil. Figures from
+  `core/counterfactual.py ledger --rows`.
+
+| Row | Gate | Side | Edge (CF tool) | Result | CF pnl |
+|---|---|---|---|---|---|
+| Labor 3rd-most seats VIC (`15e4601746c2`, WSV) | WSV | Yes | -0.091 | Yes | +0.37 |
+| KR SA unemployment increase (`6089612fc3ee`, OVV) | OVV | No | +0.130 | Yes | -5.00 |
+| KR SA unemployment decrease (`6a7882d3379e`, WSV) | WSV | No | -0.090 | No | +0.75 |
+| BTC 4 green days wk Dec7 (`82e5b00524e0`, WSV) | WSV | No | -0.290 | Yes | n/a (entry .97) |
+| BTC 5 green days wk Dec7 (`275569b690e5`, WSV) | WSV | Yes | -0.309 | No | n/a (entry .989) |
+
+  Net CF pnl -3.88 (the vetoes saved $3.88). No gate change: n=5, and two rows had no tradable entry.
