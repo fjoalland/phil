@@ -13078,3 +13078,9 @@ rows above the mid all beat it (-0.089).
   row whose only input is a poll average records AT the book mid, the same as the seat-band
   rungs (RETRO-20261208-1010) and the ordinal rows (RETRO-20261208-1210). Carve-out unchanged:
   near-final official counts are an above-book input.
+
+## 2026-12-17 04:12Z: Iran airspace closure by Dec15 settled No (RETRO-20261217-0412)
+- **Evidence only, no rule change.** Three superseding rows (.65 / .45 / .24 vs mids .661 / .484
+  / .275) all beat the mid, net dBrier -.064. The input that helped was the notice wording: a
+  maintenance-window "temporary flight restriction" with capacity limits is not a general
+  closure. n=1 market; revisit if a second airspace-closure market settles the same way.
