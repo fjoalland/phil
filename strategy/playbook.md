@@ -13100,3 +13100,14 @@ rows above the mid all beat it (-0.089).
 | BTC 5 green days wk Dec7 (`275569b690e5`, WSV) | WSV | Yes | -0.309 | No | n/a (entry .989) |
 
   Net CF pnl -3.88 (the vetoes saved $3.88). No gate change: n=5, and two rows had no tradable entry.
+
+## 2026-12-17 14:10Z: BoE Dec17 HOLD, 7 forecasts settled (FULL, cloud, RETRO-20261217-1410)
+- **Central-bank at-mid rule, 6th decision (BoE held vs book ~.80 hike): carve-out shades are sticky.**
+  When a row is shaded off the mid on a NAMED post-survey input (the allowed carve-out), keep the
+  shade until a newer named input arrives. Revert to the mid only if the book has moved at least the
+  full size of the shade toward our side. "The book has absorbed it" without that move is not a reason.
+  Evidence: the Dec16 CPI-miss shades (hike .74 vs .78, hold .25 vs .21) both beat the mid (-.06
+  each); the Dec17 02:15Z at-mid supersede gave the edge back (.20/.79, dBrier 0/-.016) while the
+  book had moved AGAINST the shade overnight. All 6 off-mid BoE rows leaned hold and beat the mid (net -.30).
+  Tally: at-mid rule 5 decisions for, 1 against. The 1 against is the carve-out case.
+- Label every central-bank decision market `central-bank` (not econ-rates) so category reads don't split.
