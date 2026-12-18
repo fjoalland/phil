@@ -13130,3 +13130,15 @@ rows above the mid all beat it (-0.089).
   also settled No. Departing below the mid on a near-dated release rung with no primary-source
   signal and <30h left scored better than the mid. n=1 for the departure: note only. Revisit the
   hard recording rule's "est = mid" default for no-signal rungs <36h out at n>=5 such rows.
+
+## 2026-12-18 10:12Z: Spain GE BNG seat-band rows settled, CERA flip (FULL, cloud, RETRO-20261218-1012)
+
+- **Near-final count carve-out narrowed (now 2W/1L).** BNG exactly-3 `c0da19024aa6` .90 vs mid .89
+  from the 99.84% provisional count lost (+.018): CERA (overseas vote, counted in the escrutinio
+  general days later) flipped the marginal Galician seat to 2. The provisional count excludes CERA.
+  Rule: where the outcome hinges on ONE marginal last D'Hondt seat in a province with a large CERA
+  census (Galicia's four provinces, Asturias, Leon, Canarias, Zamora), the provisional count is not an
+  above-book input - record at the mid until the CERA count lands. Carve-out stands for calls that
+  survive a one-seat swing (PP 15-21, PSOE most seats Biscay). Review at n>=5 carve-out rows.
+- BNG exactly-2 `77037c8ab623` .52 vs .555 won (+.032): small below-mid shading on a poll mean also
+  lost to the book; consistent with "poll-mean seat-band rows record AT the mid" (2026-12-08).
