@@ -13147,3 +13147,19 @@ rows above the mid all beat it (-0.089).
 - **Central-bank at-mid rule, 7th decision (CBR hold, `19c63fe1eb8a` .90 vs mid .935, +.006).**
   The shade rested only on a survey tail and predates the 2026-12-16 survey-vs-book extension,
   which already forbids it. Evidence only, no rule change. Tally: 6 for, 1 against (carve-out case).
+
+## 2026-12-18 18:12Z: UMich revision-sd gate fires (FULL, cloud, RETRO-20261218-1812)
+Evidence: the recalled prelim->final revision model (anchor = prelim,
+sd ~1.45) beat the mid on four independent monthly releases (Sep 2/2,
+Oct 2/2, Nov 2/2, Dec 3/3 legs). That is the exact >=4-print condition
+registered in the 2026-09-25 tally above, so the ruling's own exit applies:
+- UMich FINAL-release brackets (prelim already printed) are bet-eligible,
+  edge-class `other`, minimum stake, standard `min_edge` and wide-spread
+  veto unchanged. Prelim-release brackets (no anchor) stay forecast-only.
+- Rationale must state prelim, sd used and its basis (still recalled; an
+  ALFRED vintage source, if reachable, replaces it).
+- Re-gate: if the first two settled UMich bets both lose AND both have
+  positive brier_delta, revert to forecast-only and say so in that retro.
+Note: in Dec the asks left ~0 edge on every leg; graduation does not mean
+the market is beatable at the ask, only that the method may now be traded
+when it is.
