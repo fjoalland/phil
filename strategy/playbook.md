@@ -13111,3 +13111,14 @@ rows above the mid all beat it (-0.089).
   book had moved AGAINST the shade overnight. All 6 off-mid BoE rows leaned hold and beat the mid (net -.30).
   Tally: at-mid rule 5 decisions for, 1 against. The 1 against is the carve-out case.
 - Label every central-bank decision market `central-bank` (not econ-rates) so category reads don't split.
+
+## 2026-12-18 00:12Z: MU FQ1'27 beat forecast settled Yes (FULL, cloud, RETRO-20261218-0012)
+
+- **Strike-at-top rule scope (n=1, note only).** `0ce2f2e41f4f` MU EPS
+  > 39.37 = consensus, 0.22 above the company's guide top. Recorded .88
+  (book .915) with a small haircut for the "above guide top" shape;
+  settled Yes, dBrier +.007. The 2026-11-05 est<=.50 rule applies to
+  strikes at/above the HIGHER CONSENSUS source, not to a strike that sits
+  above company guidance but at consensus in a beat-and-raise regime.
+  There, do not haircut below the book for the guide-top shape alone.
+  Review with the main rule at n>=4.
