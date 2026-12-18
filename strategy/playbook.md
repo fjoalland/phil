@@ -13142,3 +13142,8 @@ rows above the mid all beat it (-0.089).
   survive a one-seat swing (PP 15-21, PSOE most seats Biscay). Review at n>=5 carve-out rows.
 - BNG exactly-2 `77037c8ab623` .52 vs .555 won (+.032): small below-mid shading on a poll mean also
   lost to the book; consistent with "poll-mean seat-band rows record AT the mid" (2026-12-08).
+
+## 2026-12-18 14:12Z: CBR Dec18 hold forecast settled Yes (FULL, cloud, RETRO-20261218-1412)
+- **Central-bank at-mid rule, 7th decision (CBR hold, `19c63fe1eb8a` .90 vs mid .935, +.006).**
+  The shade rested only on a survey tail and predates the 2026-12-16 survey-vs-book extension,
+  which already forbids it. Evidence only, no rule change. Tally: 6 for, 1 against (carve-out case).
