@@ -13122,3 +13122,11 @@ rows above the mid all beat it (-0.089).
   above company guidance but at consensus in a beat-and-raise regime.
   There, do not haircut below the book for the guide-top shape alone.
   Review with the main rule at n>=4.
+
+## 2026-12-18 08:12Z: Claude Opus 5.6+ by Dec17 settled No (FULL, cloud, RETRO-20261218-0812)
+
+- `62d0a94b1124` est .03 vs mid .135 (WSV, book .07/.20), settled No, dBrier -.017. The two
+  earlier rungs (Dec15/Dec16) were recorded at the mid under the AI-release hard recording rule and
+  also settled No. Departing below the mid on a near-dated release rung with no primary-source
+  signal and <30h left scored better than the mid. n=1 for the departure: note only. Revisit the
+  hard recording rule's "est = mid" default for no-signal rungs <36h out at n>=5 such rows.
