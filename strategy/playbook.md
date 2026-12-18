@@ -13163,3 +13163,11 @@ registered in the 2026-09-25 tally above, so the ruling's own exit applies:
 Note: in Dec the asks left ~0 edge on every leg; graduation does not mean
 the market is beatable at the ask, only that the method may now be traded
 when it is.
+
+## 2026-12-18 22:13Z: BanRep Dec18 +25bp hike, 4 forecasts settled (FULL, cloud, RETRO-20261218-2213)
+- **Central-bank at-mid rule, 8th decision: carve-out shades won again.** All four BanRep rows
+  leaned hike against a hold survey median. They cited named inputs: the Oct 4-3 split and the Nov
+  CPI 6.62% upside surprise. All four beat the mid (net dBrier -.158: e72a73df9238, c8e0f036dc71,
+  d937f6e467fa, 2fb760d60176). Tally: at-mid 6 for, 1 against. Named-input carve-out shades are now
+  6/6 vs the mid (BoE 2, BanRep 4). Note only (n=2): BCCh and BanRep both hiked against a hold
+  median after a CPI upside print. Review at n>=4.
