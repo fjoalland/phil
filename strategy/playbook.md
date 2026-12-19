@@ -13182,3 +13182,9 @@ when it is.
 
 - Post-window no-incident read: `d4af2d2da356` (.03 vs mid .057, No) beat the mid by dBrier -.002.
   No December strike was reported after the Nov 9 hit. Evidence only, no rule change.
+
+## 2026-12-19 08:13Z: Whitecaps MLS Cup forecast settled (FULL, cloud, RETRO-20261219-0813)
+
+- Stale-line soccer devig: `b9c33905f10e` (.74 vs mid .7575, Yes) lost to the mid by dBrier +.009.
+  The benchmark was a 4-day-old aggregator line (no odds.py key on cloud). Inside the spread, so
+  market-agrees was right. Evidence only, no rule change.
