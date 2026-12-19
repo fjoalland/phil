@@ -13177,3 +13177,8 @@ when it is.
 - Dated ceasefire ladders: `bc8716792e57` (.88 vs mid .85, Yes) beat the mid by dBrier -.008
   on the incident-cadence reading: no December strikes on Iranian territory, and maritime
   strikes are excluded by the rules. Evidence only, no rule change.
+
+## 2026-12-19 02:13Z: Saudi E-W pipeline military-action Dec15 forecast settled (FULL, cloud, RETRO-20261219-0213)
+
+- Post-window no-incident read: `d4af2d2da356` (.03 vs mid .057, No) beat the mid by dBrier -.002.
+  No December strike was reported after the Nov 9 hit. Evidence only, no rule change.
