@@ -13188,3 +13188,9 @@ when it is.
 - Stale-line soccer devig: `b9c33905f10e` (.74 vs mid .7575, Yes) lost to the mid by dBrier +.009.
   The benchmark was a 4-day-old aggregator line (no odds.py key on cloud). Inside the spread, so
   market-agrees was right. Evidence only, no rule change.
+
+## 2026-12-19 18:13Z: gas $3.35 Low forecast settled (FULL, cloud, RETRO-20261219-1813)
+
+- Near-rung gas touch: `d8ad7cace984` (.93 vs mid .845, Yes) beat the mid by dBrier -.019. The edge
+  sat inside a .748/.943 book, so no bet was possible. The pace model held on a 1.6c rung. The
+  far-rung test is 3.20 Low (`1379c7befef2`, .12 vs .065), which settles by Dec 31. Evidence only, no rule change.
