@@ -13171,3 +13171,9 @@ when it is.
   d937f6e467fa, 2fb760d60176). Tally: at-mid 6 for, 1 against. Named-input carve-out shades are now
   6/6 vs the mid (BoE 2, BanRep 4). Note only (n=2): BCCh and BanRep both hiked against a hold
   median after a CPI upside print. Review at n>=4.
+
+## 2026-12-19 00:13Z: Iran ceasefire-continues Dec15 forecast settled (FULL, cloud, RETRO-20261219-0013)
+
+- Dated ceasefire ladders: `bc8716792e57` (.88 vs mid .85, Yes) beat the mid by dBrier -.008
+  on the incident-cadence reading: no December strikes on Iranian territory, and maritime
+  strikes are excluded by the rules. Evidence only, no rule change.
