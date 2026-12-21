@@ -13239,3 +13239,17 @@ when it is.
   threshold row `523c09e1cc64` (.30 vs .3325 at 40.4%) beat the book. Lean: for RT ladders, form
   estimates only after the review embargo, from count + running rate; never bet pre-embargo on social
   reactions. n=1 film, evidence only, no rule change.
+
+## 2026-12-21 22:15Z: Sonnet 5.6 exact-date rung settled Yes; release-rung gate keyed on the question (FULL, cloud, RETRO-20261221-2215)
+
+| Row | Veto | CF fill (own side at ask) | Result |
+|---|---|---|---|
+| Sonnet 5.6 released Dec 21 (`657393e14414`) | wide-spread-veto | No @.885 vs own .95, edge +.065 | Yes won (No lost), CF -$5.00 (veto saved $5) |
+
+- **Release-rung hard rule broken again (13/14 later-than-market reads without a primary source
+  now against me).** `657393e14414` recorded .05 vs mid .20 from absence of an announcement; the
+  model shipped that day; dBrier +.264. The row was labelled `product-release`, so the gate was
+  skipped. **Rule:** the release-rung gate is keyed on the QUESTION, not the category label: any
+  rung asking whether a model, product, or feature is released/launched/announced by or on a date
+  runs `python3 strategy/tools/release_rung.py --mid <mid> --raw <own>` and the note carries its
+  output fragment. No fragment in the note = the row is recorded at the mid.
