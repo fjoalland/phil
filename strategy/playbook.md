@@ -13194,3 +13194,11 @@ when it is.
 - Near-rung gas touch: `d8ad7cace984` (.93 vs mid .845, Yes) beat the mid by dBrier -.019. The edge
   sat inside a .748/.943 book, so no bet was possible. The pace model held on a 1.6c rung. The
   far-rung test is 3.20 Low (`1379c7befef2`, .12 vs .065), which settles by Dec 31. Evidence only, no rule change.
+
+## 2026-12-21 02:13Z: Loki/Doomsday forecast chain settled (FULL, cloud, RETRO-20261221-0213)
+
+- Film-plot leak vs a sliding book: `166f0e5849c9`/.92, `875e8f46685f`/.68, `50f15f2d50f6`/.58 (Yes)
+  net dBrier -.044 vs mid; the last row (.58 vs .52) did all the beating. The book fell .95 -> .52 on
+  reviews that did not confirm the death, with no counter-leak, and converged leaks were right. Lean:
+  absence of confirmation from spoiler-averse reviews is not a counter-leak; do not supersede toward
+  the book on it alone. n=1 market, evidence only, no rule change.
