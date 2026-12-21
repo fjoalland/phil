@@ -13206,3 +13206,13 @@ when it is.
   Pad status "Go" + road closures did not beat the outside view (~3/5 first-day liftoff, F8/F10/F16
   scrubbed day one). Lean: keep first-target-day launch estimates near the outside view, not the
   status board. n=1, evidence only, no rule change.
+
+## 2026-12-21 12:15Z: CNN F&G Dec 18 ladder settled, 13 forecasts (FULL, cloud, RETRO-20261221-1215)
+
+- The ladder settled in 35-44. Net dBrier -1.19 vs the recorded mid, but most of that is junk-mid
+  tails (books ~.7 wide), not skill. The real miss is `f4b340af56eb` (.73 on 25-34). I split Kalshi's
+  FEAR 25-44 bucket on the premise "an exit from <25 lands just above the edge", but the exit came on
+  a +3.2% S&P day (Dec 17 close 32.03), and Dec 18 rose again to 35+. Lean: when I sub-split a
+  Kalshi KXFEAR bucket, center on the latest print plus the S&P session drift (~8 pt/session on big
+  days), never on the bucket edge just crossed. Treat Polymarket F&G mids as artefacts unless the
+  spread is under .15. n=1 ladder, evidence only, no rule change.
