@@ -13216,3 +13216,18 @@ when it is.
   Kalshi KXFEAR bucket, center on the latest print plus the S&P session drift (~8 pt/session on big
   days), never on the bucket edge just crossed. Treat Polymarket F&G mids as artefacts unless the
   spread is under .15. n=1 ladder, evidence only, no rule change.
+
+## 2026-12-21 16:13Z: CF-table exclusions for the F&G Dec 18 ladder + funnel backfill (FULL, cloud)
+
+- **Documented CF-table exclusions (reconcile.py check 5).** The 11 settled wide-spread-veto rows of
+  the CNN F&G Dec 18 ladder (graded in RETRO-20261221-1215, closed 35-44, all Yes legs lost):
+  `2421efb15801`, `b68dff3770f6`, `4b2a60a3b917`, `6070e70b7fc8`, `f00a76f01c74`, `8e6094da20d9`,
+  `3757689cd91c`, `c5db5393fdd9`, `bb13d27b1abe`, `ecedc60cca5d`, `dae1b64525ae`. Counterfactual
+  check on the recorded books: no row's est cleared the Yes ask on either side by
+  `min_edge_wide_book` (.30); the largest No-side gap was `6070e70b7fc8` (No est .99 vs No ask .95,
+  +.04), still far under .30. So none of the 11 would have been placed even without the veto:
+  counterfactual P&L $0, n_bets 0, side split 0/0. They add nothing to the veto table, and they are
+  excluded here as ladder tails behind junk books (spreads .41-.90).
+- **Funnel backfill:** the 12:12Z FULL wrote no funnel line (reconcile check 6, plus forecasts
+  `657393e14414` and `e7996ab1624e` unattributed). Backfilled from the cycles.log prose with
+  `"backfill": true`. pool_by_query is unrecoverable.
