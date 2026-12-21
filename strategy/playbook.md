@@ -13202,3 +13202,7 @@ when it is.
   reviews that did not confirm the death, with no counter-leak, and converged leaks were right. Lean:
   absence of confirmation from spoiler-averse reviews is not a counter-leak; do not supersede toward
   the book on it alone. n=1 market, evidence only, no rule change.
+- Launch-date first-target-day: `992b69b7acb4`/.55 (No; F16 scrubbed Dec 20) dBrier -.017 vs mid.
+  Pad status "Go" + road closures did not beat the outside view (~3/5 first-day liftoff, F8/F10/F16
+  scrubbed day one). Lean: keep first-target-day launch estimates near the outside view, not the
+  status board. n=1, evidence only, no rule change.
