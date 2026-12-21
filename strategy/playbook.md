@@ -13231,3 +13231,11 @@ when it is.
 - **Funnel backfill:** the 12:12Z FULL wrote no funnel line (reconcile check 6, plus forecasts
   `657393e14414` and `e7996ab1624e` unattributed). Backfilled from the cycles.log prose with
   `"backfill": true`. pool_by_query is unrecoverable.
+
+## 2026-12-21 18:15Z: Avengers: Doomsday RT ladder settled, 7 forecasts (FULL, cloud, RETRO-20261221-1815)
+
+- All Yes rows lost (final < 41%). Net dBrier -.014 vs mid. Pre-embargo rows (.07/.18) carried no
+  information; post-embargo rows read the live RT page and the late-review running rate, and the
+  threshold row `523c09e1cc64` (.30 vs .3325 at 40.4%) beat the book. Lean: for RT ladders, form
+  estimates only after the review embargo, from count + running rate; never bet pre-embargo on social
+  reactions. n=1 film, evidence only, no rule change.
