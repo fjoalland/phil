@@ -13253,3 +13253,15 @@ when it is.
   rung asking whether a model, product, or feature is released/launched/announced by or on a date
   runs `python3 strategy/tools/release_rung.py --mid <mid> --raw <own>` and the note carries its
   output fragment. No fragment in the note = the row is recorded at the mid.
+
+## 2026-12-22 00:15Z: Doomsday OW ladder, Starship F16, Iran ceasefire settled, 21 forecasts (FULL, cloud, RETRO-20261222-0015)
+
+| Row | Veto | CF fill (own side at ask) | Result |
+|---|---|---|---|
+| Doomsday OW >= $400M (`ffebce838428`) | outside-view-veto | No @.08 vs own .25, edge +.17 | No won, CF **+11.50u** (veto cost a winner; category bar would likely have blocked too) |
+| Starship F16 by Dec 21 (`d602a83cf7a4`) | wide-spread-veto | No @.25 vs own .30, edge +.05 | Yes won (No lost), CF -1.00u (veto saved $5) |
+
+- Box-office thin-book lean: `ffebce838428` shaded a ~.55 tracker read UP to .75 because a $28k
+  book at .93 looked like "unexplained depth". The film opened 360-400M. All 8 >=400M rows net
+  dBrier -1.07 vs mid. Lean: on box-office opening rungs, a thin book above every public tracker is
+  not informed depth; keep the tracker centre. n=1 film, box-office stays forecast-only, no rule change.
