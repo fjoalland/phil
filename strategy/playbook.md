@@ -13265,3 +13265,16 @@ when it is.
   book at .93 looked like "unexplained depth". The film opened 360-400M. All 8 >=400M rows net
   dBrier -1.07 vs mid. Lean: on box-office opening rungs, a thin book above every public tracker is
   not informed depth; keep the tracker centre. n=1 film, box-office stays forecast-only, no rule change.
+
+## 2026-12-22 02:15Z: Dune 3 OW rungs + Starship <5 settled, 3 forecasts (FULL, cloud, RETRO-20261222-0215)
+
+- Box-office preview-day lean (pairs with the Doomsday thin-book lean above): Dune 3 rows
+  e60d42d8da80/40e93b4e2438 spread mass toward 90-110 against a tight .80/.83 book sitting INSIDE
+  the 80-100 tracker range on Friday-preview day; the book won (net dBrier +.059). Reading: a book
+  OUTSIDE every tracker is not informed (Doomsday); a book INSIDE the tracker range after Friday
+  previews likely has the Friday number -> record at the mid unless I can read the Friday figure.
+  n=2 films, box-office stays forecast-only.
+- Starship launch-window lean: 78b1a8cc0e48 (.24 on <5 in 2026) used P(launch in window) .82 the day
+  after a GSE scrub; the vehicle flew (dBrier +.048). With d602a83cf7a4, the day-after-scrub
+  outside-view shade is 1-2 against me (n=3). Lean: do not put next-day retry launch odds below ~.88
+  unless a specific vehicle issue is reported.
