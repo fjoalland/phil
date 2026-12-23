@@ -13278,3 +13278,25 @@ when it is.
   after a GSE scrub; the vehicle flew (dBrier +.048). With d602a83cf7a4, the day-after-scrub
   outside-view shade is 1-2 against me (n=3). Lean: do not put next-day retry launch odds below ~.88
   unless a specific vehicle issue is reported.
+
+## 2026-12-23 16:11Z: November PCE ladders settled, 34 forecasts (FULL, cloud, RETRO-20261223-1611)
+
+| Row | Veto | CF fill (own side at ask) | Result |
+|---|---|---|---|
+| Core PCE YoY 3.4 (`612bd0aa2f62`, superseded Dec 12) | outside-view-veto | No @.64 vs own .76, edge +.12 | Yes won (No lost), CF -$5.00 (veto saved $5) |
+| Starship fully reusable before 2027 (`0f93451d1586`) | outside-view-veto | No @.60 vs own .72, edge +.12 | Yes won (No lost), CF -$5.00 (veto saved $5) |
+| PCE MoM 0.1 (`424fa75eff8b`) | wide-spread-veto | Yes @.42 vs own .47, edge +.05 | won, CF +$6.90 (veto cost a winner) |
+| Core PCE MoM 0.3 (`67f2e09fc1b6`) | wide-spread-veto | Yes @.33 vs own .37, edge +.04 | lost, CF -$5.00 (veto saved $5) |
+| PCE YoY 3.6 (`2d0fb355689f`) | wide-spread-veto | No @.78 vs own .83, edge +.05 | No won, CF +$1.41 |
+| PCE YoY 3.8 (`c300863e2599`) | wide-spread-veto | Yes @.27 vs own .30, edge +.03 (< min_edge) | won, tool CF +$13.52 |
+| PCE MoM 0.5 (`2fad1431985c`) | wide-spread-veto | entry .993 outside [.02,.95], no CF fill | No won, CF $0 |
+
+  Side split (this table): OVV 0W/2L, -$10.00 (both No, veto saved). WSV fillable 3W/1L, +$16.83
+  (Yes 2W/1L +$15.42, No 1W/0L +$1.41).
+  Lifetime (tool): wide-spread-veto 291 settled, 220 fillable, 116W/104L, CF -$172.29 (net-saving);
+  outside-view-veto 353 rows, 343 fillable, 136W/207L, CF +$273.10.
+- PCE family forecasting: 18 latest rows summed dBrier -0.690 vs mid. Most of it came from
+  dead tails the books priced at .22-.28 and from the YoY 3.8 rung. Every edge sat behind a wide
+  spread, so nothing was placeable. Lean: a PCE ladder after CPI and PPI is forecast-rich and
+  bet-poor. Record the whole ladder at the mechanical estimate, never at a junk mid. n=1 event,
+  no rule change.
