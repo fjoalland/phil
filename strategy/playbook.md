@@ -13311,3 +13311,21 @@ when it is.
   evidence only, no hard rule.
 - F&G Dec18 35-44 rung: the superseded split rows (.25/.10/.20) lost to the mid; the final
   last-close-driven row (.52 vs .33) beat it by .22. Confirms RETRO-20261221-1215. No new edit.
+
+## 2026-12-25 20:13Z: wide-spread-veto table catch-up for the RETRO-20261225-0210 settlements (FULL, cloud)
+
+The 02:10Z retro graded these five settled wide-spread-veto rows but left the counterfactual
+table untouched (reconcile.py check 5 flagged it at 20:13Z). Rows from `core/counterfactual.py
+ledger --skip-reason wide-spread-veto --rows`, $5 flat on the model's side; narrative lives in
+RETRO-20261225-0210.
+
+| Row | own/mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Vox <16% Spain GE, superseded (`d54684abb207`) | 0.82/0.66 | Yes | +0.049 | No | -5.00 |
+| F&G Dec18 35-44, superseded (`dfde1b979032`) | 0.25/0.41 | No | -0.230 | Yes | non-trade (entry .98 off-band) |
+| F&G Dec18 35-44, superseded (`7c429eaff73e`) | 0.10/0.25 | No | -0.070 | Yes | non-trade (entry .97 off-band) |
+| F&G Dec18 35-44, superseded (`50dd5ee6d396`) | 0.20/0.33 | No | -0.069 | Yes | -5.00 |
+| F&G Dec18 35-44, final (`f3338022aa1d`) | 0.52/0.33 | Yes | -0.024 | Yes | +4.19 |
+
+  Totals (tool, wide-spread-veto): 296 rows, 223 trd, 117W/106L, -$178.10, dBrier -0.0271.
+  This batch net -5.81 on 3 fills. The veto keeps saving money in aggregate. No new rule.
