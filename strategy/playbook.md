@@ -13300,3 +13300,14 @@ when it is.
   spread, so nothing was placeable. Lean: a PCE ladder after CPI and PPI is forecast-rich and
   bet-poor. Record the whole ladder at the mechanical estimate, never at a junk mid. n=1 event,
   no rule change.
+
+## 2026-12-25 02:10Z: Spider-Man death, Vox <16%, F&G Dec18 35-44 late settles, 7 forecasts (FULL, cloud, RETRO-20261225-0210)
+
+- Film-plot definitional risk: `1e735be9fa7b` (.62 vs mid .505, Yes) lost — the Maguire off-screen
+  planet-explosion "death" resolved No. My note had already named both failure modes (no body +
+  "deliberately ambiguous" clause; resolver reading "Spider-Man" as Holland). Lean: when the death is
+  off-screen or the rules carry an ambiguity clause, and I can name a plausible No reading, do not sit
+  above the mid; the Loki chain (on-screen, converged leaks) is the contrasting Yes case. n=2 markets,
+  evidence only, no hard rule.
+- F&G Dec18 35-44 rung: the superseded split rows (.25/.10/.20) lost to the mid; the final
+  last-close-driven row (.52 vs .33) beat it by .22. Confirms RETRO-20261221-1215. No new edit.
