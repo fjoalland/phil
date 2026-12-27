@@ -7846,6 +7846,13 @@ handful of alien rows is enough to flip a small-n cell's sign.
 forecast cell, note it contains one NCAAF row (`32f25ca85db8`). Do not
 hand-edit journals to "fix" it — journals are core-written, full stop.
 
+**Second instance (2026-12-27 14:1xZ FULL, cloud).** Forecasts `198297053bcd`
+(Werwulf RT >=80, family cell `box-office`) and `08cac1dfd094` (Hormuz 7d MA
+2+, family cells `shipping-traffic`/`countable-metric`) were recorded under
+`news`. When quoting the `news` forecast cell, exclude these two. Before
+recording, grep forecasts.jsonl for the family's prior tag (one-liner:
+`grep -c` on the question stem) and reuse the modal tag.
+
 ## DEEP-2026-09-22: where the skill lives — the by-class ledger the next fortnight answers to
 
 All-time settled forecasts by skip_reason (own-side Brier vs the mid at
