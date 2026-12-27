@@ -13343,3 +13343,22 @@ RETRO-20261225-0210.
 | Cybercab <=$30k 2026 (`4fedbb3c20ec`) | 0.62/0.76 | No | +0.098 | Yes | -5.00 (veto saved $5) |
 
   Totals (tool, wide-spread-veto): 297 rows, 224 trd, 117W/107L, -$183.10, dBrier -0.0268. Net-saving; no change.
+
+## 2026-12-27 08:11Z: Christmas-snow family settled No in 5 cities, 15 forecasts (FULL, cloud, RETRO-20261227-0811)
+
+- US snow-day markets (NWS grid read): 13/15 rows beat the mid, mean dBrier about -.089. It was one weather
+  system, so n≈5. The grid's `snowfallAmount` = 0 plus surface temperature beat a mid that priced a changeover
+  tail (Philadelphia .06-.12 vs .32-.40; Milwaukee; NYC). Weather stays no-bet (below the ~15 bar).
+- Lean (a): in-window `-SN` METARs with P0000 (zero liquid) are not evidence of reaching 0.1 in. Cleveland
+  .40 -> .62 on such obs lost to the earlier grid/PoP read; Milwaukee .03 -> .15 likewise.
+- Lean (b): when the total depends on a rain->snow changeover that the obs still do not show by about
+  08Z, fade toward No rather than hold the grid number. Burlington .87/.78 on a 35 mm grid lost; the 10Z .65
+  (below a .90 mid) was the family's best row.
+
+| Row | own/mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Cleveland snow Xmas, superseded (`e4ed33f963f7`) | 0.35/0.555 | No | +0.060 | No | +3.47 |
+| Cleveland snow Xmas, superseded (`f374db4ead84`) | 0.40/0.555 | No | +0.010 | No | +3.47 |
+
+  Totals (tool, wide-spread-veto): 299 rows, 226 trd, 119W/107L, -$176.15, dBrier -0.0277. Batch +6.94
+  missed; the veto is still net-saving in aggregate. No change.
