@@ -13329,3 +13329,17 @@ RETRO-20261225-0210.
 
   Totals (tool, wide-spread-veto): 296 rows, 223 trd, 117W/106L, -$178.10, dBrier -0.0271.
   This batch net -5.81 on 3 fills. The veto keeps saving money in aggregate. No new rule.
+
+## 2026-12-27 02:11Z: Cybercab <=$30k in 2026 settled Yes, 4 forecasts (FULL, cloud, RETRO-20261227-0211)
+
+- Product-release symbolic year-end launches: my Dec20/Dec21 rows (.48/.62) faded a ~.55-.76 mid
+  because no retail handover had happened yet. The first delivery came Dec23 and the market resolved
+  Yes. Lean: when the company has set a date, is taking orders and has a history of symbolic year-end
+  deliveries, "not done yet" with 1-2 weeks left is not a reason to sit 10+ points under the mid.
+  n=1 market (4 correlated rows), evidence only.
+
+| Row | own/mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Cybercab <=$30k 2026 (`4fedbb3c20ec`) | 0.62/0.76 | No | +0.098 | Yes | -5.00 (veto saved $5) |
+
+  Totals (tool, wide-spread-veto): 297 rows, 224 trd, 117W/107L, -$183.10, dBrier -0.0268. Net-saving; no change.
