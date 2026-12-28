@@ -13381,3 +13381,15 @@ RETRO-20261225-0210.
   already struck. Boat or vessel strikes next to an un-struck country are a lead-in signal that raises
   that country's soil-strike hazard; they never count as evidence of "no new theater". Evidence: two
   forecasts (Dec 20, Dec 25) named Nigeria/Yemen/Iraq/Mexico and missed Cuba after weeks of public buildup.
+
+## 2026-12-28 16:15Z: CNN F&G Dec 24 ladder settled 45-55, 11 forecasts (FULL, cloud, RETRO-20261228-1615)
+
+- Net dBrier +.44 vs mid (behind). Early rows (Dec 13 .08, Dec 22 .28 on the winning 45-55 leg)
+  faded a ~25 -> 54 rally; late rows (live print in bucket, <=1.5 sessions) beat the mid. Second
+  ladder in a row where I underestimated multi-session drift (Dec 18 ladder, RETRO-20261221-1215).
+- **F&G level-ladder sd rule (2 ladders, lean):** with k>=2 sessions left, sd ~= 6*sqrt(k) pts,
+  centered on the latest print plus recent per-session drift; never put the leg the trend points
+  into below ~.20. With <=1 session (half-day especially) sd ~1-2: trust the live print and do not
+  inflate the adjacent tail (`ed0e157b0a46` .25 vs mid .077 lost).
+- Wide-spread veto audit: the only positive-gap vetoed rows (3a7488758929 No +.11,
+  ed0e157b0a46 Yes +.14) would both have lost. Veto confirmed.
