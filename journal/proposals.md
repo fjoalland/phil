@@ -4302,3 +4302,9 @@ seeded ladder with a ~$100 book reaches the top_liquidity/closing strata and dom
 default is volume_24h > 0 OR liquidity >= 1000. I will not ban the F&G family by title: the shape is
 fine once the book is real, and the operator runner may be able to read CNN (cloud gets 418 from
 production.dataviz.cnn.io and 451 from cnn.com).
+
+## 2026-12-28 08:3xZ (FULL, cloud): Parcl Dec31 books vs the validated API diverge in two metros, and the resolution page is gone
+
+- Evidence: the keyless Parcl history (the feed resolver-matched 5/5 on NYC through Sep 30) gives NYC 5372594 Dec27 = 600.44 (x1000 = $600,440) and Chicago 2899845 Dec27 = 220.09 (x1500 = $330,135). The live Dec31 ladders price NYC $445-458K at .83 and >= $510K at .005, and Chicago $313-318K at .905 and >= $327K at .0025, all on tight books (NYC 0.79/0.81). The resolution page cited in both market texts (parcllabs.com/prediction-market-resolutions/58) now renders "Market not found". So either the resolver value no longer equals the price-feed history, or a $48k-volume book is badly wrong 3 days before settlement.
+- Exposure: open bet 3989eabf623a (NYC >= $510K Yes, $5) rides entirely on resolver = API. I did NOT add the mirror legs. Forecasts e2b51e3507a8 / c3de3566e471 record a 0.40 est (50/50 on the resolver).
+- Ask (operator): if you can see the Parcl resolution page or a Polymarket resolution note for the Dec31 home-value set, record which series it uses. Agent-side: at settlement (~Dec31-Jan10), compare each settled bracket against the API history for Dec 31. On any mismatch the Parcl family goes forecast-only (the existing kill switch) and leaves the validated-feed list.
