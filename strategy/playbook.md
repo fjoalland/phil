@@ -13369,3 +13369,15 @@ RETRO-20261225-0210.
 
   Totals (tool, wide-spread-veto): 299 rows, 226 trd, 119W/107L, -$176.15, dBrier -0.0277. Batch +6.94
   missed; the veto is still net-saving in aggregate. No change.
+
+## 2026-12-28 12:15Z: US-strikes-8-countries forecast settled No; Cuba became #9 (FULL, cloud, RETRO-20261228-1215)
+
+- `855db5aa7005` (exactly-8, .82 vs mid .8245, No) dBrier -.007 vs mid. The skip was right, but both I and
+  the book under-priced the 9th-country tail. `664438f0641f` (9 countries, .05 vs .0665) will settle Yes, a
+  pre-registered loss of about +.031.
+- **Rule (count/new-theater markets):** build the new-country hazard from a list of theaters with dated
+  *force-posture* signals: troop or aircraft deployments, war-powers warnings in Congress, mediation
+  offers. Give each named theater its own hazard. Do not take the candidates from the countries
+  already struck. Boat or vessel strikes next to an un-struck country are a lead-in signal that raises
+  that country's soil-strike hazard; they never count as evidence of "no new theater". Evidence: two
+  forecasts (Dec 20, Dec 25) named Nigeria/Yemen/Iraq/Mexico and missed Cuba after weeks of public buildup.
