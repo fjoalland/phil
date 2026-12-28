@@ -13393,3 +13393,13 @@ RETRO-20261225-0210.
   inflate the adjacent tail (`ed0e157b0a46` .25 vs mid .077 lost).
 - Wide-spread veto audit: the only positive-gap vetoed rows (3a7488758929 No +.11,
   ed0e157b0a46 Yes +.14) would both have lost. Veto confirmed.
+
+## 2026-12-28 18:15Z: LA-05 runoff ladder + RT rows settled (FULL, cloud, RETRO-20261228-1815)
+
+- `c20de6be0aec` (LA-05 R by 12-16, own .17 vs mid .473, won) dBrier +.411. My N(R+20, sd 8) used an
+  unvalidated ~14-pt special-election D swing; the realized swing was ~18-22 and the book's modal leg
+  was right. RT late-window rows (Werwulf, Angry Birds 3) beat or matched the mid again.
+- **Lean (special-election margin ladders, n=1):** if my margin model rests on an unvalidated swing
+  parameter and the book's modal leg is >=.40 where I have <.20, center between my model and the
+  book's modal leg; count a large fundraising gap as a center shift. No bets against the book's modal
+  leg on such a model.
