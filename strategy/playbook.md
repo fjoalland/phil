@@ -13403,3 +13403,10 @@ RETRO-20261225-0210.
   parameter and the book's modal leg is >=.40 where I have <.20, center between my model and the
   book's modal leg; count a large fundraising gap as a center shift. No bets against the book's modal
   leg on such a model.
+
+## 2026-12-29 00:15Z: Iran ceasefire-continues Dec25/Dec28 forecasts settled (FULL, cloud, RETRO-20261229-0015)
+
+- Dated ceasefire ladders: `781b52898842` (US x Iran Dec25, .60 vs mid .54, Yes) beat the mid by
+  dBrier -.052 by lowering the pre-Jan-1 hazard on Trump's "after new year" framing.
+  `fa3c21fddcdb` (Israel x Iran Dec28, .895 vs .93, Yes) lost +.006, which is normal variance.
+  Evidence only. The `news` category stays forecast-only (bets 0/6).
