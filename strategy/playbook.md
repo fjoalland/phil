@@ -13426,3 +13426,13 @@ RETRO-20261225-0210.
   dBrier -.052 by lowering the pre-Jan-1 hazard on Trump's "after new year" framing.
   `fa3c21fddcdb` (Israel x Iran Dec28, .895 vs .93, Yes) lost +.006, which is normal variance.
   Evidence only. The `news` category stays forecast-only (bets 0/6).
+
+**2026-12-30 12:10Z note: year-end national-debt step (countable-metric,
+debt-threshold markets).** Debt to the Penny shows a one-day jump on the
+last business day of each year (intragovernmental trust-fund interest
+credits plus coupon settlement): 2022 +94B, 2023 +90B, 2024 +69B,
+2025 +142B (fiscaldata API, pulled this cycle). Through Dec25 I estimated the
+$41T market (665519) as a pure drift problem (.22) and missed this. For any
+"debt hits $X by Dec 31" market, add the year-end step explicitly (and the
+mirror Jun 30 credit for mid-year markets), and price the risk that the
+last-day record, published two days later, is not counted.
