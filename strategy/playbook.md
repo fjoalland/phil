@@ -13436,3 +13436,12 @@ $41T market (665519) as a pure drift problem (.22) and missed this. For any
 "debt hits $X by Dec 31" market, add the year-end step explicitly (and the
 mirror Jun 30 credit for mid-year markets), and price the risk that the
 last-day record, published two days later, is not counted.
+
+## 2026-12-30 20:2xZ: re-quote gate before `place` (FULL, cloud; evidence: 3bd1d4060db3)
+
+Malacca 210+ Dec31 (`3bd1d4060db3`, forecast `d8b1ce76eeee`): I sized the edge off a
+gamma `bestAsk` .825 read ~10 min earlier. The forecast row recorded `best_ask_at_record`
+.901 and I placed anyway; it filled .899, edge +.001, a $5 bet with no edge. Rule: after
+`forecast.py record --skip-reason bet`, read that row's `best_ask_at_record` and recompute
+est - ask; if it is below min_edge, do NOT run `place` — supersede the row to
+`no-edge` instead. Gamma `bestAsk` is a scouting number only, never the edge basis.
