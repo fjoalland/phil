@@ -8013,6 +8013,22 @@ Mar 1, Apr 1, Apr 30 2026; two sat within 0.7 idx of an edge and still
 agreed). So the published history is the resolver's value, and late revisions
 are not a live risk on that evidence.
 
+> **SUPERSEDED 2026-12-30 00:3xZ (FULL, cloud): the v1 endpoint above is
+> NO LONGER the resolver feed.** The resolution pages now read
+> `GET https://www.parcllabs.com/api/prediction-markets/price-feed-v2?parclId=<id>&startDate=..&endDate=..`
+> (descriptions say "pricefeed_v2"), and v1 and v2 diverge badly: Miami City
+> 5352987 v1 555.09 vs v2 406.49 on Dec 29; NYC 5372594 v1 ~675 vs v2
+> 446.88. The v2 levels are what the Dec31 books price (Miami $851-870K
+> mid .947 = v2 406.49 x 2100 = $853.6K; NYC >= $510K mid .005 = v2 x 1000
+> = $447K). Evidence of cost: bet 3989eabf623a (NYC >= $510K, Yes $5 @.24,
+> est .98 on the v1 level) is a near-certain -$5 because the model read the
+> wrong series; it was never a 24%-drop bet, the drop already sat in v2.
+> Rule: Parcl legs are quoted ONLY from v2 (`strategy/tools/parcl_v2.py`,
+> parcl id and medianSqft come from the resolution page's own config — the
+> market text often omits the id). Any standing Parcl forecast built on v1
+> is stale and is re-read on v2 before it informs a bet. `parcl_season.py`
+> still reads v1 — use it for shape only, never for levels.
+
 Method: take the latest print, measure the index move needed to cross each
 bracket edge by the resolution date, and read the empirical frequency of
 that move over 2020-26 horizon-matched changes, both unconditional and
