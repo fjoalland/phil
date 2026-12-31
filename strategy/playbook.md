@@ -13473,3 +13473,23 @@ est - ask; if it is below min_edge, do NOT run `place` — supersede the row to
 | Fed LB <=0.5% before 2027 (`6983314e4cf5`) | 0.005/0.377 | No | -0.001 | No | non-trade (ask .996) |
 
   Totals (tool, wide-spread-veto): 319 rows, 236 trd, 124W/112L, -$198.48, dBrier -0.0281. Net-saving; no change.
+
+## 2026-12-31 22:15Z: year-end Treasury par-touch family settled (FULL, cloud, RETRO-20261231-2215)
+
+- **Final-print-day par-equivalent: prior par + session change, never tracker level minus a basis
+  (n=4 rows / 2 markets / 1 session, 4/4 lost to the mid, sum +.985 dBrier).** The 2Y 4.90 rows
+  `1e9113afc1b2` (.40 vs .615), `1eac35c80a81` (.33 vs .71), `23ad6079e88d` (.42 vs .705) and 5Y 5.00
+  `3db6b612df0a` (.60 vs .969) each subtracted a "TE ~3bp above par" basis measured on ONE day (Dec30).
+  On Dec31, TE closed 4.99 against par 4.98 (basis 1bp), and par moved more than TE's session change
+  (2Y +15bp vs +13bp, 5Y +17bp vs +13bp). From now on, for a Treasury touch rung on the last 1-2 prints:
+  par-equiv = latest official par + the tracker's session change. Remaining-session sd >= half of the
+  session's realized move so far, never the calm-day 3bp. And when the book has repriced to >=.60 (or
+  <=.40) on that same live session, est_prob = mid unless an official intraday source contradicts it,
+  cited in the note. The touch drift rule above is unchanged; rows stay forecast-only.
+
+| Row | own/mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| TSLA close >380 Dec31 (`7462d863ebd9`) | 0.69/0.835 | No | +0.090 | Yes | -5.00 |
+| 2Y hit 5.00 before 2027 (`a7c1502c9f09`) | 0.15/0.266 | No | -0.035 | No | +0.65 |
+
+  Totals (tool, wide-spread-veto): 321 rows, 238 trd, 125W/113L, -$202.84, dBrier -0.0278. Batch -4.35. Net-saving; no change.
