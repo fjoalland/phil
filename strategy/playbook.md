@@ -13455,3 +13455,21 @@ est - ask; if it is below min_edge, do NOT run `place` — supersede the row to
   dated wholesale (RBOB/Platts) move after the book's last repricing points the other
   way, cited in the note. The never-bet gate is unchanged. The 7 wide-spread-veto rows in
   the family scored against placeholder mids and are not skill evidence.
+
+## 2026-12-31 20:15Z: year-end status-at-date rows settled (FULL, cloud, RETRO-20261231-2015)
+
+- **Status-at-date snapshot markets: record at the mid (n=7, 7/7 shaded rows lost to the mid).**
+  The rows were Le Pen and Ossoff odds-leader, Rubio runner-up, OpenAI best model (x2), Google
+  best model, and Z.ai 3rd Chinese AI. Every one was right in direction but sat .7-3.8pt below
+  the mid on the side that won (sum +.0355 dBrier). That is a generic haircut toward .5, not
+  evidence. Widens the RETRO-20261031-2010 rule (book >=.90, <=3 days): for any odds-leader,
+  runner-up, best-model or rank-at-date market with <=14 days left, a gap stable across 2+
+  screens and no dated catalyst inside the window, est_prob = mid. Any deviation cites the
+  dated catalyst in the note. Slipping-event rows (Hasina return, each slip dated) are not
+  covered; there, fading the mid was right (-.042).
+
+| Row | own/mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Fed LB <=0.5% before 2027 (`6983314e4cf5`) | 0.005/0.377 | No | -0.001 | No | non-trade (ask .996) |
+
+  Totals (tool, wide-spread-veto): 319 rows, 236 trd, 124W/112L, -$198.48, dBrier -0.0281. Net-saving; no change.
