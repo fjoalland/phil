@@ -13445,3 +13445,13 @@ gamma `bestAsk` .825 read ~10 min earlier. The forecast row recorded `best_ask_a
 `forecast.py record --skip-reason bet`, read that row's `best_ask_at_record` and recompute
 est - ask; if it is below min_edge, do NOT run `place` — supersede the row to
 `no-edge` instead. Gamma `bestAsk` is a scouting number only, never the edge basis.
+
+## 2026-12-31 18:15Z: AAA December family settled (FULL, cloud, RETRO-20261231-1815)
+
+- **Coherent AAA ladder: record at the mid (n=3, 3/3 book-right).** `1379c7befef2` 3.20 Low
+  was .12 vs a coherent .05/.08 book, settled No, dBrier +.010. The naive -1.2c/day trend
+  (Dec17 3.366) became -0.2c/day (Dec31 3.338). This replaces the Dec3 three-quarters
+  shade: for a coherent, tight ladder (neighbour asks <= .08), est_prob = mid unless a
+  dated wholesale (RBOB/Platts) move after the book's last repricing points the other
+  way, cited in the note. The never-bet gate is unchanged. The 7 wide-spread-veto rows in
+  the family scored against placeholder mids and are not skill evidence.
