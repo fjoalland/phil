@@ -8028,6 +8028,15 @@ are not a live risk on that evidence.
 > market text often omits the id). Any standing Parcl forecast built on v1
 > is stale and is re-read on v2 before it informs a bet. `parcl_season.py`
 > still reads v1 — use it for shape only, never for levels.
+>
+> **Graded 2027-01-01 02:15Z (RETRO-20270101-0215):** 3989eabf623a lost -$5 as
+> predicted. The 79 Parcl forecast rows recorded before 12-30 (on v1 levels) scored
+> dBrier +.060 (30 behind the mid). The 3 rows recorded on v2 after 12-30 scored
+> -.0005. All of this is ONE feed error (n_eff 1). New rule: a Parcl leg can be
+> a BET only in a city whose v2 level has been matched to >= 2 settled brackets
+> (the old 5/5 NYC match was on v1). Until then, that city's legs are forecast-only.
+> Deep retros grade housing-index with the pre-12-30 Parcl rows left out or labelled as
+> feed-error.
 
 Method: take the latest print, measure the index move needed to cross each
 bracket edge by the resolution date, and read the empirical frequency of
