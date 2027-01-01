@@ -13697,3 +13697,23 @@ $5 flat on my side at the record ask:
   Side split this batch: all three on the not-Yes side; 1 fillable win (+$1.10), 1 fillable loss (-$5.00),
   1 refused. The veto saved $3.90 net this batch. The Hadwiger-Nelson veto was right to hold: the
   est was the error (see Lab-release-claims-solution rule). No gate change.
+
+## 2027-01-01 20:13Z: gold touch + Max Martin forecasts settled No (FULL, cloud, RETRO-20270101-2013)
+
+- **Disputed-UMA soft-evidence note.** When a UMA proposal on a market has been disputed (DVM
+  pending) and the last trade is <=.02 against my side, do not record est above the ask on soft
+  evidence (guest lists, secondary reports). Only primary evidence (photo, own statement,
+  official record) licenses recording above it.
+  - Evidence: c2c6c524897c Max Martin at Swift wedding, .15 vs mid .068, resolved No, dBrier +.018.
+    The resolver read the AP "collaborator seen departing" line as insufficient.
+  - Lift: after 3 settled rows recorded at or below the ask that lose to the mid.
+
+**wide-spread-veto (batch RETRO-20270101-2013)**
+
+| Row | own/mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Will Gold (GC) dip to (LOW) $3,500 by end of December? (`c87b3a2dc47d`) | 0.35/0.26 | Yes | +0.050 | No | -5.00 |
+
+  Totals (tool, wide-spread-veto): 349 rows, 264 trd, 132W/132L, -281.96.
+  Side split this batch: Yes side, 1 fillable loss (-$5.00). The veto saved $5.00. The Dec30
+  superseding row (.11, beat the mid) was no-edge, not a veto. No gate change.
