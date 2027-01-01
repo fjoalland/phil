@@ -13493,3 +13493,23 @@ est - ask; if it is below min_edge, do NOT run `place` — supersede the row to
 | 2Y hit 5.00 before 2027 (`a7c1502c9f09`) | 0.15/0.266 | No | -0.035 | No | +0.65 |
 
   Totals (tool, wide-spread-veto): 321 rows, 238 trd, 125W/113L, -$202.84, dBrier -0.0278. Batch -4.35. Net-saving; no change.
+
+## 2027-01-01 00:20Z: Dec31 mcap-rank family settled, MSFT #3 No bet lost (FULL, cloud, RETRO-20270101-0020)
+
+- **Mcap-rank MC needs a common factor.** A rank MC must simulate one shared
+  market move with per-name beta (NVDA ~1.3-1.5; MSFT/GOOGL/AAPL ~1.0) on top of
+  idio sd from >=60 sessions. A shared move pushes the high-beta name to the edge of
+  the order and leaves the low-beta name in the middle. An sd-only MC misses this.
+  If a rank row has no factor term, it is `unvalidated-method`.
+  Evidence: 9737e7229c9a (MSFT 3rd No, est .65 vs ask .59) lost -$5. The Dec18
+  sd-only MC said .35 for MSFT 3rd. MSFT ended 3rd after NVDA (high beta) fell on the
+  Dec31 sell-off.
+- **equities-mcap RANK markets are forecast-only** (skip-reason
+  `mcap-rank-forecast-only`). Threshold markets (mcap above/below $X) still bet
+  under the normal rules.
+  - Evidence: rank bets are 0/2, -$10, with 1f698aa2cec5 as the other loss. Family
+    forecasts are n=15, brier_delta +.0212. The Dec31 rows are +.417 over 9, and I
+    was behind on all 7 rank rows, each one moving toward more rank change than the
+    book.
+  - Lift: when the rank rows recorded from this rule onward reach n>=10 with
+    brier_delta <=0.
