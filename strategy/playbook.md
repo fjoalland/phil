@@ -13565,3 +13565,58 @@ Result = whether the recorded outcome happened.
   recomputed for the backlog). Net-saving; no change. Process note: every settling tick must run
   `python3 strategy/tools/reconcile.py` before committing its retro. This backlog built up over ~4 days
   because nobody ran the check.
+
+## 2027-01-01 08:15Z: measles single-release counter lost, Variational No won, veto-table backfill (FULL, cloud, RETRO-20270101-0815)
+
+- **Single-last-release counters.** This covers a market that resolves on a counter's value "at
+  resolution time", where the last scheduled publication before the deadline is known, e.g. the CDC
+  weekly update with none until after the deadline. Model the shortfall against that ONE release's
+  reporting volume, not the underlying pace. In a holiday window, the holiday-reduced pace (<=0.5x)
+  is the MEDIAN, not the floor. Cap est at .80 unless (a) the threshold is already met, or (b) a
+  0.5x pace closes the gap with >=1.5x margin.
+  - Evidence: e3b82fd2f7d8 measles >=10k Yes, .839 vs est .92, lost -$5. The Dec29 release printed
+    9,934, +724 over Dec17-28, below the "halved pace" floor I had written. dBrier +.149.
+  - Lift: after 3 settled rows of this shape with dBrier <=0 under the cap.
+
+Veto counterfactual rows added (reconcile.py check 5 backlog: 02:02Z Parcl ladder, 00:36Z USD/ARS, and
+this tick's Starship/Variational). Figures from `core/counterfactual.py ledger --rows`, $5 flat on my
+side at the record ask:
+
+**wide-spread-veto**
+
+| Row | own/mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Will the median home value in the Chicago Metro be at l (`2ce60964f6c6`) | 0.92/0.14 | Yes | +0.670 | No | -5.00 |
+| Will the median home value in Dallas Metro be less than (`9f4394462efc`) | 0.75/0.255 | Yes | +0.250 | Yes | +5.00 |
+| Will the median home value in NYC be at least $510,000  (`fddfdf8efbe9`) | 0.97/0.155 | Yes | +0.700 | No | -5.00 |
+| Will the median home value in Denver Metro be at least  (`019e77a2608c`) | 0.75/0.26 | Yes | +0.250 | No | -5.00 |
+| Will the median home value in San Francisco Metro be at (`10f1c692a327`) | 0.5/0.14 | Yes | +0.240 | No | -5.00 |
+| Will the median home value in Austin Metro be at least  (`560daf0d9ef8`) | 0.23/0.14 | Yes | -0.030 | No | -5.00 |
+| Will the median home value in the US be at least $423,0 (`d97cd87e1f54`) | 0.42/0.15 | Yes | +0.150 | No | -5.00 |
+| Will the median home value in the DC Metro be at least  (`fe0b6790da43`) | 0.55/0.135 | Yes | +0.300 | No | -5.00 |
+| Will the median home value in Dallas Metro be less than (`b8adbb45c6d0`) | 0.931/0.26 | Yes | +0.431 | Yes | +5.00 |
+| Will the median home value in Denver Metro be at least  (`1bdc3e790920`) | 0.707/0.265 | Yes | +0.207 | No | -5.00 |
+| Will the median home value in the Chicago Metro be less (`eb0c5c082cd6`) | 0.01/0.15 | not Yes | +0.040 | No | +0.26 |
+| Will the median home value in the Chicago Metro be at l (`74cc2622facf`) | 0.921/0.155 | Yes | +0.651 | No | -5.00 |
+| Will the median home value in the DC Metro be at least  (`feac2582de69`) | 0.52/0.15 | Yes | +0.250 | No | -5.00 |
+| Will the median home value in San Francisco Metro be at (`2373941ac62c`) | 0.463/0.15 | Yes | +0.193 | No | -5.00 |
+| Will the median home value in NYC be at least $510,000  (`9e0df18619bf`) | 0.99/0.22 | Yes | +0.600 | No | -5.00 |
+| Will the median home value in Los Angeles Metro be at l (`edc4ba2b87a5`) | 0.389/0.14 | Yes | +0.149 | No | -5.00 |
+| Will the official USD to ARS exchange rate be between 1 (`e60cc0fc375a`) | 0.76/0.86 | not Yes | +0.040 | Yes | -5.00 |
+| Will 5-6 SpaceX Starship launches successfully reach Sp (`363edf215351`) | 0.76/0.87 | not Yes | +0.070 | Yes | -5.00 |
+| Will Variational launch a token by December 31, 2026? (`40b5751c8357`) | 0.25/0.33 | not Yes | +0.050 | No | +2.14 |
+
+  Totals (tool, wide-spread-veto): 425 rows, 259 trd, 129W/130L, -275.43.
+
+**outside-view-veto**
+
+| Row | own/mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Will the median home value in the DC Metro be between $ (`84dc384953b2`) | 0.05/0.29 | not Yes | +0.230 | No | +1.94 |
+| Will the median home value in the Chicago Metro be at l (`95486f90c0da`) | 0.87/0.215 | Yes | +0.650 | No | -5.00 |
+| Will the median home value in the DC Metro be at least  (`965e05069071`) | 0.27/0.125 | Yes | +0.130 | No | -5.00 |
+
+  Totals (tool, outside-view-veto): 366 rows, 346 trd, 137W/209L, +265.04.
+
+  Batch: wide-spread-veto 19 rows, CF -$62.60 (most of it the v1-feed Parcl error the veto caught);
+  outside-view-veto 3 rows, CF -$8.06. Both vetoes stay net-saving. No rule change.
