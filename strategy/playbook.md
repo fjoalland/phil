@@ -13620,3 +13620,45 @@ side at the record ask:
 
   Batch: wide-spread-veto 19 rows, CF -$62.60 (most of it the v1-feed Parcl error the veto caught);
   outside-view-veto 3 rows, CF -$8.06. Both vetoes stay net-saving. No rule change.
+
+## 2027-01-01 10:15Z: year-end "become law this year" family settled No, veto-table rows (FULL, cloud, RETRO-20270101-1015)
+
+- **Presented-but-unsigned bill vs a calendar deadline.** This covers a "become law by <date>" market
+  where the bill has been presented to the President and the 10-day (Sundays excluded) window runs to
+  or past the deadline. A verbal "I'm going to sign it" is not a signing. Once presentment is done and
+  no signing is reported, each day without a signature lowers P(law by deadline), and a holiday week
+  lowers it faster. The book's steady slide is the signature clock, not an "unexplained move". Rule:
+  with <=6 days left, no signing reported and no signing event scheduled, do not record above the
+  book mid. Shade toward it and re-record each day.
+  - Evidence: S.6088 (Chip Security 1426259 / AI OVERWATCH 1426260). Presented Dec21, Trump said
+    Dec24 he would sign, still unsigned Dec31, both markets resolved No. My Dec27 rows were
+    297e91b3fbd7 .27 vs .171, 17b6302a0b88 .22 vs .108 and 0802130efd34 .22 vs .120, tagged
+    `unexplained-move`. All three lost to the mid (dBrier +.044/+.037/+.034). The unexplained-move
+    tally gets one family-level market-right instance.
+  - Lift: after 3 settled presented-bill rows recorded at or below the mid that lose to it.
+
+Veto counterfactual rows (reconcile.py check 5). Figures from `core/counterfactual.py ledger --rows`,
+$5 flat on my side at the record ask:
+
+**outside-view-veto**
+
+| Row | own/mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Will Export-control chip security become law this year? (`d64fda951209`) | 0.05/0.60 | not Yes | +0.500 | No | +6.11 |
+| Will Export-control chip security become law this year? (`e384a1642932`) | 0.33/0.535 | not Yes | +0.190 | No | +5.42 |
+
+  Totals (tool, outside-view-veto): 358 rows, 348 trd, 139W/209L, +276.57.
+
+**wide-spread-veto**
+
+| Row | own/mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Will Ursula von der Leyen visit Ukraine by December 31, 2026? (`a69ec655a1c6`) | 0.05/0.104 | not Yes | -0.033 | No | refused (entry .983 outside [0.02, 0.95]) |
+| Next Z.ai GLM (5.5+) released by December 31, 2026? (`e1b4f62e7a83`) | 0.07/0.161 | not Yes | +0.051 | No | +0.69 |
+
+  Totals (tool, wide-spread-veto): 344 rows, 260 trd, 130W/130L, -274.74.
+
+  Batch: outside-view-veto 2 rows, CF +$11.53 (both missed wins). The Dec20 .05 record was right on
+  the outcome but for the wrong reason (it missed the Senate's standalone passage, and the next row
+  superseded it). wide-spread-veto 1 fillable row, CF +$0.69. The vetoes cost $12.22 this batch.
+  Lifetime OVV is still net positive on the tool totals, and n=3 fills is small. No gate change.
