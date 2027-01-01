@@ -13513,3 +13513,46 @@ est - ask; if it is below min_edge, do NOT run `place` — supersede the row to
     book.
   - Lift: when the rank rows recorded from this rule onward reach n>=10 with
     brier_delta <=0.
+
+| Row | own/mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| NVDA 3rd-largest Dec31 (`bdf8ef4217e5`) | 0.27/0.1835 | Yes | +0.038 | No | non-trade (edge at ask .232 < min_edge .04) |
+
+  Totals (tool, wide-spread-veto): 322 rows, 238 trd, 125W/113L, -$202.84, dBrier -0.0278 (unchanged: non-trade row). Net-saving; no change.
+
+### 2027-01-01 00:20Z: WSV CF backlog, Dec 28-31 settlements (17 rows missed by earlier cycles)
+
+`reconcile.py` check 5 flagged 17 settled wide-spread-veto rows with no table entry. They come from
+the Dec 28 F&G/box-office, Dec 31 AAA-gas and Korea/crude/sanctions settlements. The rule used for
+each row is mechanical:
+- Side: the side my estimate favoured versus the mid at record.
+- Edge: my probability on that side minus the ask at record. For the No side, that ask is 1 - bid.
+- Trade: only if edge >= min_edge .04.
+- CF pnl: $5 stake at that ask.
+
+Result = whether the recorded outcome happened.
+
+| Row | own/mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| Will the Fear & Greed Index be between 25 and 34 on Dec (`581941327fd9`) | 0.38/0.435 | not Yes | -0.310 | No | non-trade (edge -0.310 < .04) |
+| Will the Fear & Greed Index be between 45 and 55 on Dec (`5f146417e38a`) | 0.08/0.375 | not Yes | -0.060 | Yes | non-trade (edge -0.060 < .04) |
+| Will the Fear & Greed Index be 24 or below on December  (`ae5cd1568cb9`) | 0.26/0.4 | not Yes | -0.230 | No | non-trade (edge -0.230 < .04) |
+| Will the Fear & Greed Index be between 66 and 75 on Dec (`9bdfd2904d89`) | 0.01/0.225 | not Yes | +0.020 | No | non-trade (edge +0.020 < .04) |
+| Will the Fear & Greed Index be between 56 and 65 on Dec (`a5c926c49597`) | 0.01/0.125 | not Yes | +0.050 | No | +0.32 |
+| Will the Fear & Greed Index be 24 or below on December  (`d1305bce7324`) | 0.34/0.375 | not Yes | -0.270 | No | non-trade (edge -0.270 < .04) |
+| Will "The Angry Birds Movie 3" score at least 25 on the (`6dca8adc513c`) | 0.8/0.585 | Yes | +0.010 | Yes | non-trade (edge +0.010 < .04) |
+| Will US crude oil reserves fall to 255M by December 25, (`3ef0de6475e7`) | 0.38/0.335 | Yes | -0.080 | No | non-trade (edge -0.080 < .04) |
+| Will South Korea’s 2026 Annual Inflation be between 2.7 (`62c0d929da87`) | 0.3/0.397 | not Yes | +0.036 | Yes | non-trade (edge +0.036 < .04) |
+| US imposes new sanctions on China by December 31, 2026? (`3d7701dc7de7`) | 0.6/0.73 | not Yes | +0.050 | Yes | -5.00 |
+| Will US gas hit $3.10 (Low) in December? (`60d5956f2c1c`) | 0.03/0.46 | not Yes | -0.020 | No | non-trade (edge -0.020 < .04) |
+| Will US gas hit $3.45 (High) in December? (`7975338ac2ff`) | 0.03/0.485 | not Yes | -0.020 | No | non-trade (edge -0.020 < .04) |
+| Will US gas hit $3.50 (High) in December? (`b8759ae5c2b5`) | 0.02/0.47 | not Yes | -0.010 | No | non-trade (edge -0.010 < .04) |
+| Will US gas hit $3.35 (High) in December? (`d1419ce140eb`) | 0.12/0.505 | not Yes | -0.100 | No | non-trade (edge -0.100 < .04) |
+| Will US gas hit $3.30 (Low) in December? (`997fc128815f`) | 0.03/0.11 | - | - | miss | non-trade (no book at record) |
+| Will US gas hit $3.40 (High) in December? (`cd451ed25bbe`) | 0.06/0.475 | not Yes | -0.010 | No | non-trade (edge -0.010 < .04) |
+| Will US gas hit $3.05 (Low) in December? (`f859a10e348d`) | 0.02/0.237 | not Yes | -0.009 | No | non-trade (edge -0.009 < .04) |
+
+  Totals (tool, wide-spread-veto): 339 rows, 240 trd, 126W/114L, -$207.52 (batch -$4.68; dBrier not
+  recomputed for the backlog). Net-saving; no change. Process note: every settling tick must run
+  `python3 strategy/tools/reconcile.py` before committing its retro. This backlog built up over ~4 days
+  because nobody ran the check.
