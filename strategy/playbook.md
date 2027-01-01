@@ -2057,6 +2057,17 @@ secondary trackers, the resolver read is not discarded: either reconcile it
 (timestamp, basis) or weight it as at least a co-equal scenario in est_prob.
 The category stays forecast-only under the 2026-08-19 ruling.
 
+**Announced-expulsion / severance rule (RETRO-20270101-1215, evidence
+8c207ee69ee0).** "U.S. diplomat expelled by Dec 31" was recorded Yes .76
+(mid .68) on Cuba's Dec28 announcement of severed ties and "ordering all
+American diplomats to leave" with no dated order; it resolved No. A
+government's announced intent to expel, without a dated formal order or a
+reported departure inside the window, is not a resolved expulsion: on
+act-verb markets (expelled, arrested, sanctioned, withdrawn), cap est_prob
+at the liquid mid until the act itself is reported by a wire, and never
+above it on the announcement alone. The resolver-ambiguity skip was right
+(a bet at .744 would have lost $5); the forecast itself was miscalibrated.
+
 ## Open-position monitoring (DEEP-2026-08-02)
 
 Positions are held to resolution — never exited — but their live prices
