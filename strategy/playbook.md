@@ -2068,6 +2068,17 @@ at the liquid mid until the act itself is reported by a wire, and never
 above it on the announcement alone. The resolver-ambiguity skip was right
 (a bet at .744 would have lost $5); the forecast itself was miscalibrated.
 
+**Lab-release-claims-solution rule (RETRO-20270101-1415, evidence
+d6fdbb309a0f).** "AI lab announces Hadwiger-Nelson solution in 2026" was
+recorded Yes .45 against a liquid book (.713/.92, liq $5k, vol24h $7k) on my
+reading that OpenAI's Oct 2026 CNP>=6 claim was a "partial result" the rules
+exclude. It resolved Yes. On "AI solves / announces solution" markets, when
+a lab has published a claimed result and a liquid book prices Yes >= .70,
+my own reading of "partial vs full" is not evidence the resolver shares:
+keep est_prob within .10 of the liquid mid unless the resolver has stated
+its read or a primary source (the paper's own abstract) disclaims a full
+solution. Same family as the liquid-book-holds-after-headline corollary.
+
 ## Open-position monitoring (DEEP-2026-08-02)
 
 Positions are held to resolution — never exited — but their live prices
@@ -13667,9 +13678,22 @@ $5 flat on my side at the record ask:
 | Will Ursula von der Leyen visit Ukraine by December 31, 2026? (`a69ec655a1c6`) | 0.05/0.104 | not Yes | -0.033 | No | refused (entry .983 outside [0.02, 0.95]) |
 | Next Z.ai GLM (5.5+) released by December 31, 2026? (`e1b4f62e7a83`) | 0.07/0.161 | not Yes | +0.051 | No | +0.69 |
 
-  Totals (tool, wide-spread-veto): 344 rows, 260 trd, 130W/130L, -274.74.
+  Totals (tool, wide-spread-veto): 344 rows, 260 trd, 130W/130L, -274.74 (superseded below).
 
   Batch: outside-view-veto 2 rows, CF +$11.53 (both missed wins). The Dec20 .05 record was right on
   the outcome but for the wrong reason (it missed the Senate's standalone passage, and the next row
   superseded it). wide-spread-veto 1 fillable row, CF +$0.69. The vetoes cost $12.22 this batch.
   Lifetime OVV is still net positive on the tool totals, and n=3 fills is small. No gate change.
+
+**wide-spread-veto (batch RETRO-20270101-1415)**
+
+| Row | own/mid | Side | Edge | Result | CF pnl |
+|---|---|---|---|---|---|
+| US announces yen intervention by December 31, 2026? (`43d7c50c1251`) | 0.12/0.545 | not Yes | +0.060 | No | +1.10 |
+| US announces yen intervention by December 31, 2026? (`ef6acf414c08`) | 0.04/0.51 | not Yes | -0.010 | No | refused (entry .97 outside [0.02, 0.95]) |
+| AI lab announces Hadwiger-Nelson problem solution in 2026? (`d6fdbb309a0f`) | 0.45/0.8165 | not Yes | +0.263 | Yes | -5.00 |
+
+  Totals (tool, wide-spread-veto): 348 rows, 263 trd, 132W/131L, -276.96.
+  Side split this batch: all three on the not-Yes side; 1 fillable win (+$1.10), 1 fillable loss (-$5.00),
+  1 refused. The veto saved $3.90 net this batch. The Hadwiger-Nelson veto was right to hold: the
+  est was the error (see Lab-release-claims-solution rule). No gate change.
