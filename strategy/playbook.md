@@ -1807,6 +1807,12 @@ Prefer, in order:
    moved asks to 0.98+. The window between fact-public and book-repriced is
    usually gone by the time scan surfaces it — verify with the live book
    before spending research time.
+   Reverse case (RETRO-20270102-0815, Ornn H100 ace67245e85b, +.136
+   dBrier): on resolution day, when the PRIMARY SOURCE has not yet posted
+   the resolving print and a tight book (spread <= .05) is coherent with
+   its sibling brackets, the book is the fresher source. Record own within
+   ~10 pts of the mid unless I can cite the resolving print myself, and
+   never bet against such a book.
 
 Avoid: anything the protected config bans (sub-daily crypto), in-play markets,
 markets whose resolution criteria I don't fully understand after reading the
