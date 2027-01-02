@@ -2056,6 +2056,11 @@ It resolved No. When ANY read of the named resolution source conflicts with
 secondary trackers, the resolver read is not discarded: either reconcile it
 (timestamp, basis) or weight it as at least a co-equal scenario in est_prob.
 The category stays forecast-only under the 2026-08-19 ruling.
+Tally (RETRO-20270102-0415): rial range forecasts now 1-1 vs the mid.
+`2b9706e523a4` (Dec31 2.5-3.0M, .65 vs mid .54, Yes) was built from a dated
+Bonbast archive series (Dec1/Dec9/Dec18 prints, drift fitted, then vol) and
+beat the mid by -0.089 Brier. The archive-series method is the one to reuse;
+the category stays forecast-only until n>=5 settled rows beat the mid net.
 
 **Announced-expulsion / severance rule (RETRO-20270101-1215, evidence
 8c207ee69ee0).** "U.S. diplomat expelled by Dec 31" was recorded Yes .76
